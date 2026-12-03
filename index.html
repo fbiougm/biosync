@@ -31,7 +31,7 @@ a{color:inherit}
 .bar span.fill{display:inline-block;height:1.1em;background:#7fd1ae;border-radius:4px;min-width:4px}
 .bar .lab{width:13em;flex:none}
 .title-row{display:flex;gap:4vw;align-items:center;flex-wrap:wrap}
-.qr{background:#fff;padding:10px;border-radius:12px;width:min(28vh,220px)}
+.qr{background:#fff;padding:10px;border-radius:12px;width:min(42vh,360px)}
 .qr img{display:block;width:100%}
 .url{font-family:ui-monospace,monospace;font-size:clamp(1rem,2vw,1.6rem);color:#ffe08a}
 #deckbar{color:var(--deckink);position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;align-items:center;justify-content:flex-end;padding:.6rem 1rem;background:rgba(11,31,42,.92)}
@@ -136,6 +136,7 @@ label.check{flex-direction:row!important;align-items:center;gap:.4rem!important;
     <p>Filter by level, funding and type. Every entry links to its source.</p>
     <p><button class="btn solid" type="button" data-go-explore>Open the explorer (E)</button></p>
     <p>On your phone: <span class="url">fbiougm.github.io/biosync</span></p>
+    <div class="qr"><img src="qr.svg" alt="QR code linking to the opportunity explorer" onerror="this.closest('.qr').remove()"></div>
   </section>
 
   <section class="slide" aria-label="How to start">
