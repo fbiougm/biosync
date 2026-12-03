@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Growing Beyond: Mobility Opportunities for Biology Students</title>
+<meta name="description" content="BIOSYNC 2026 talk and explorer of outgoing mobility opportunities for Biology students at UGM.">
+<style>
+:root{--ink:#0b1f2a;--paper:#fff;--muted:#4a5a64;--line:#d5dde2;--accent:#0a6b4f;--accent2:#b8860b;--deck:#0b1f2a;--deckink:#f4f7f5;--deckmuted:#b9c7cf;
+  --full:#0a6b4f;--partial:#8a5a00;--self:#8b1e3f;--none:#4a5a64}
+*{box-sizing:border-box}
+html,body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.45}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* deck */
+#deck{background:var(--deck);color:var(--deckink);min-height:100vh}
+.slide{display:none;min-height:100vh;padding:5vh 6vw 12vh;flex-direction:column;justify-content:center;gap:2.5vh}
+.slide.active{display:flex}
+.slide h1{font-size:clamp(2rem,5.2vw,4.6rem);line-height:1.08;margin:0}
+.slide h2{font-size:clamp(1.7rem,3.8vw,3.2rem);margin:0}
+.slide p,.slide li{font-size:clamp(1.1rem,2.1vw,1.9rem)}
+.slide ul{margin:0;padding-left:1.2em}
+.kicker{color:#7fd1ae;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:clamp(.9rem,1.5vw,1.3rem)!important;margin:0}
+.muted{color:var(--deckmuted)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2vw}
+.tile{background:#13303f;border-radius:12px;padding:1rem 1.2rem}
+.tile b.big{display:block;font-size:clamp(2rem,4vw,3.4rem);line-height:1}
+.tile small{font-size:clamp(.95rem,1.4vw,1.2rem);color:var(--deckmuted)}
+.bar{display:flex;align-items:center;gap:.8rem;font-size:clamp(1rem,1.8vw,1.6rem);margin:.35rem 0}
+.bar span.fill{display:inline-block;height:1.1em;background:#7fd1ae;border-radius:4px;min-width:4px}
+.bar .lab{width:13em;flex:none}
+.title-row{display:flex;gap:4vw;align-items:center;flex-wrap:wrap}
+.qr{background:#fff;padding:10px;border-radius:12px;width:min(28vh,220px)}
+.qr img{display:block;width:100%}
+.url{font-family:ui-monospace,monospace;font-size:clamp(1rem,2vw,1.6rem);color:#ffe08a}
+#deckbar{color:var(--deckink);position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;align-items:center;justify-content:flex-end;padding:.6rem 1rem;background:rgba(11,31,42,.92)}
+#deckbar button,.btn{font:inherit;font-size:1rem;padding:.5rem .9rem;border-radius:8px;border:2px solid #7fd1ae;background:transparent;color:inherit;cursor:pointer}
+.btn.solid{background:#7fd1ae;color:var(--ink);font-weight:700}
+#counter{color:var(--deckmuted);margin-right:auto;font-variant-numeric:tabular-nums}
+.dates li{margin:.25rem 0}
+.dates .when{color:#ffe08a;font-variant-numeric:tabular-nums;font-weight:700}
+/* explorer */
+#explore{display:none;max-width:1200px;margin:0 auto;padding:1rem}
+body.exploring #deck,body.exploring #deckbar{display:none}
+body.exploring #explore{display:block}
+#explore header{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:baseline;justify-content:space-between}
+#explore h1{font-size:1.6rem;margin:.2rem 0}
+.notice{background:#fff7e0;border-left:5px solid var(--accent2);padding:.6rem .9rem;margin:.6rem 0;border-radius:4px}
+form#filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.7rem;margin:.8rem 0;align-items:end}
+form#filters label{display:flex;flex-direction:column;font-size:.9rem;font-weight:600;gap:.2rem}
+form#filters input[type=search],form#filters select{font:inherit;font-weight:400;padding:.5rem;border:1px solid #8a99a3;border-radius:6px;background:#fff;color:var(--ink)}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:.4rem .7rem;margin:0;grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:end}
+legend{font-weight:700;padding:0 .3rem}
+label.check{flex-direction:row!important;align-items:center;gap:.4rem!important;font-weight:400!important}
+#explore .btn{border-color:var(--accent);color:var(--accent)}
+#count{font-weight:700;margin:.4rem 0}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(20rem,1fr));gap:1rem;padding:0;list-style:none}
+.card{border:1px solid var(--line);border-radius:10px;padding:1rem;display:flex;flex-direction:column;gap:.45rem}
+.card h2{font-size:1.1rem;margin:0}
+.card p{margin:0}
+.meta{color:var(--muted);font-size:.95rem}
+.badges{display:flex;flex-wrap:wrap;gap:.35rem}
+.badge{font-size:.8rem;font-weight:700;padding:.15rem .5rem;border-radius:999px;border:1px solid currentColor}
+.f-full{color:var(--full)}.f-partial{color:var(--partial)}.f-self{color:var(--self)}.f-none{color:var(--none)}
+.card dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .6rem;margin:0;font-size:.93rem}
+.card dt{font-weight:700;color:var(--muted)}
+.card dd{margin:0}
+.card details{font-size:.9rem}
+.card summary{cursor:pointer;color:var(--accent);font-weight:600}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem}
+.apply{font-weight:700;color:var(--accent)}
+@media (max-width:600px){.bar .lab{width:8em}#deckbar button{padding:.4rem .6rem}}
+@media print{#deckbar{display:none}.slide{display:flex;page-break-after:always;min-height:auto}}
+</style>
+</head>
+<body>
+<main id="deck" aria-roledescription="carousel" aria-label="Talk slides">
+  <section class="slide" aria-roledescription="slide" aria-label="Title">
+    <p class="kicker">BIOSYNC 2026 · Fakultas Biologi UGM · 11 December 2026</p>
+    <div class="title-row">
+      <div style="flex:1 1 30rem">
+        <h1>Growing Beyond: Mobility Opportunities for Biology Students</h1>
+        <p class="muted">Matin Nuhamunada, Ph.D. · OIA Biology</p>
+        <p>Open the explorer on your phone: <span class="url">fbiougm.github.io/biosync</span></p>
+      </div>
+      <div class="qr" id="qrbox"><img src="qr.svg" alt="QR code linking to the opportunity explorer" onerror="this.closest('.qr').remove()"></div>
+    </div>
+  </section>
+
+  <section class="slide" aria-label="Why mobility">
+    <p class="kicker">Why go</p>
+    <h2>One semester, one lab, one summer abroad can change your path</h2>
+    <ul>
+      <li>Hands-on research in labs you can't reach from Yogyakarta</li>
+      <li>Credits and degrees that count back at UGM</li>
+      <li>Supervisors and peers who become your master's and PhD network</li>
+    </ul>
+    <div class="cols" id="whyStats"></div>
+  </section>
+
+  <section class="slide" aria-label="Program types">
+    <p class="kicker">The menu</p>
+    <h2>What kinds of programs exist</h2>
+    <div class="cols" id="typeTiles"></div>
+  </section>
+
+  <section class="slide" aria-label="Who pays">
+    <p class="kicker">Who pays</p>
+    <h2>Funding across the programs in the explorer</h2>
+    <div id="fundBars"></div>
+    <p class="muted">Selection runs through: <span id="schemes"></span></p>
+  </section>
+
+  <section class="slide" aria-label="Am I eligible">
+    <p class="kicker">Am I eligible?</p>
+    <h2>What most calls ask for</h2>
+    <div class="cols">
+      <div class="tile"><b class="big" id="gpaTop">–</b><small id="gpaNote"></small></div>
+      <div class="tile"><b class="big">English</b><small>TOEFL ITP 450–500, IELTS 5.5–6.5, or the host's own test. Get a score early: most calls ask for one.</small></div>
+      <div class="tile"><b class="big">Papers</b><small>Transcript, CV, motivation letter, a lecturer's recommendation, faculty nomination, passport.</small></div>
+    </div>
+    <div id="levelBars"></div>
+  </section>
+
+  <section class="slide" aria-label="Calendar">
+    <p class="kicker">When</p>
+    <h2>Dates in the latest calls</h2>
+    <ul class="dates" id="upcoming"></ul>
+    <p class="muted">Taken from the most recent posts. Calls change every year: check the official page before you apply.</p>
+  </section>
+
+  <section class="slide" aria-label="Live explorer">
+    <p class="kicker">Live</p>
+    <h2>Find what fits you</h2>
+    <p>Filter by level, funding and type. Every entry links to its source.</p>
+    <p><button class="btn solid" type="button" data-go-explore>Open the explorer (E)</button></p>
+    <p>On your phone: <span class="url">fbiougm.github.io/biosync</span></p>
+  </section>
+
+  <section class="slide" aria-label="How to start">
+    <p class="kicker">How to start</p>
+    <h2>Three steps for this semester</h2>
+    <ol style="font-size:clamp(1.1rem,2.1vw,1.9rem)">
+      <li>Get an English score and keep your GPA at 3.0 or above</li>
+      <li>Pick two or three programs here and note when they opened last year</li>
+      <li>Talk to OIA Biology and ask a lecturer for a recommendation early</li>
+    </ol>
+    <p class="muted">Watch: <a href="https://oia.ugm.ac.id">oia.ugm.ac.id</a> · <a href="https://biologi.ugm.ac.id">biologi.ugm.ac.id</a> · <a href="https://oiabiologyugm.notion.site">OIA Biology Notion</a><br>
+    Ask: <a href="mailto:oia.biology@ugm.ac.id">oia.biology@ugm.ac.id</a> · <a href="mailto:pc.mobility@ugm.ac.id">pc.mobility@ugm.ac.id</a></p>
+  </section>
+</main>
+
+<nav id="deckbar" aria-label="Slide controls">
+  <span id="counter" aria-live="polite"></span>
+  <button type="button" id="prev" aria-label="Previous slide">←</button>
+  <button type="button" id="next" aria-label="Next slide">→</button>
+  <button type="button" data-go-explore>Explorer</button>
+</nav>
+
+<section id="explore" aria-labelledby="exploreTitle">
+  <header>
+    <h1 id="exploreTitle">Mobility opportunities for Biology students</h1>
+    <button class="btn" type="button" id="toDeck">Back to slides</button>
+  </header>
+  <p class="notice"><b>These are past and recent calls, not a list of open deadlines.</b> Use them to see what comes back and when, then check the official page before applying.</p>
+  <form id="filters" role="search" onsubmit="return false">
+    <label>Search<input type="search" id="q" placeholder="e.g. Japan, marine, Leeds"></label>
+    <label>Type<select id="type"><option value="">All types</option></select></label>
+    <label>Funding<select id="funding"><option value="">Any funding</option><option value="full">Fully funded</option><option value="partial">Partly funded</option><option value="self">Self-funded</option><option value="none">Not stated</option></select></label>
+    <label>Country<select id="country"><option value="">All countries</option></select></label>
+    <fieldset>
+      <legend>Am I eligible?</legend>
+      <label>My level<select id="level"><option value="">Any level</option><option value="S1">S1 (bachelor's)</option><option value="S2">S2 (master's)</option><option value="S3">S3 (doctoral)</option></select></label>
+      <label class="check"><input type="checkbox" id="noEnglish"> I don't have an English score yet</label>
+      <button class="btn" type="reset" id="reset">Clear filters</button>
+    </fieldset>
+  </form>
+  <p id="count" aria-live="polite"></p>
+  <ul id="cards"></ul>
+</section>
+
+<script>
+const TYPES={"short-term":"Short-term / summer","exchange":"Exchange semester","double-degree":"Double degree","internship":"Internship","research":"Research stay","conference":"Conference / competition","scholarship":"Degree scholarship"};
+const FUND={full:"Fully funded",partial:"Partly funded",self:"Self-funded",none:"Funding not stated"};
+const MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+const $=s=>document.querySelector(s);
+const el=(tag,attrs={},...kids)=>{const n=document.createElement(tag);for(const[k,v]of Object.entries(attrs))k==="class"?n.className=v:n.setAttribute(k,v);for(const k of kids)if(k!=null)n.append(k);return n};
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:null;
+const fundKey=e=>e.funding||"none";
+let DATA=[];
+
+// dates like 2027-02-01 or "1 Feb 2027" mentioned in typical_timing
+function datesIn(text){
+  const out=[];if(!text)return out;
+  for(const m of text.matchAll(/(\d{4})-(\d{2})-(\d{2})/g))out.push(new Date(+m[1],+m[2]-1,+m[3]));
+  for(const m of text.matchAll(/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})/g)){const mo=MON[m[2].toLowerCase()];if(mo!=null)out.push(new Date(+m[3],mo,+m[1]))}
+  return out;
+}
+const today=new Date();today.setHours(0,0,0,0);
+const fmt=d=>d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+
+function bars(target,rows){
+  const max=Math.max(1,...rows.map(r=>r[1]));
+  target.replaceChildren(...rows.map(([lab,n])=>el("div",{class:"bar"},el("span",{class:"lab"},lab),el("span",{class:"fill",style:`width:${n/max*40}vw`,"aria-hidden":"true"}),el("b",{},String(n)))));
+}
+function count(arr,f){const m=new Map();for(const x of arr)for(const k of[].concat(f(x)))m.set(k,(m.get(k)||0)+1);return m}
+
+function buildSlides(){
+  const countries=new Set(DATA.map(e=>e.country).filter(Boolean));
+  $("#whyStats").replaceChildren(
+    el("div",{class:"tile"},el("b",{class:"big"},String(DATA.length)),el("small",{},"programs in the explorer")),
+    el("div",{class:"tile"},el("b",{class:"big"},String(countries.size)),el("small",{},"host countries")),
+    el("div",{class:"tile"},el("b",{class:"big"},String(DATA.filter(e=>e.funding==="full").length)),el("small",{},"fully funded")));
+  const byType=count(DATA,e=>e.type);
+  $("#typeTiles").replaceChildren(...Object.keys(TYPES).filter(t=>byType.get(t)).map(t=>{
+    const ex=DATA.filter(e=>e.type===t).slice(0,2).map(e=>e.name.replace(/\s*\(.*?\)/g,"")).join("; ");
+    return el("div",{class:"tile"},el("b",{class:"big"},String(byType.get(t))),el("b",{},TYPES[t]),el("br"),el("small",{},ex));
+  }));
+  const f=count(DATA,fundKey);
+  bars($("#fundBars"),["full","partial","self","none"].map(k=>[FUND[k],f.get(k)||0]));
+  const sc=count(DATA.filter(e=>e.scheme),e=>e.scheme);
+  $("#schemes").textContent=[...sc].sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${k} (${n})`).join(" · ");
+  const gpas=count(DATA.filter(e=>e.eligibility.min_gpa),e=>e.eligibility.min_gpa);
+  const top=[...gpas].sort((a,b)=>b[1]-a[1])[0];
+  if(top){$("#gpaTop").textContent="GPA "+top[0].toFixed(2);$("#gpaNote").textContent=`is the most common minimum (${top[1]} of ${[...gpas.values()].reduce((a,b)=>a+b,0)} programs that state one).`}
+  const lv=count(DATA,e=>e.eligibility.level.length?e.eligibility.level:["not stated"]);
+  bars($("#levelBars"),[["Open to S1",lv.get("S1")||0],["Open to S2",lv.get("S2")||0],["Open to S3",lv.get("S3")||0]]);
+  const up=DATA.map(e=>({e,d:datesIn(e.typical_timing).filter(d=>d>=today).sort((a,b)=>a-b)[0]})).filter(x=>x.d).sort((a,b)=>a.d-b.d).slice(0,8);
+  $("#upcoming").replaceChildren(...(up.length?up.map(({e,d})=>el("li",{},el("span",{class:"when"},fmt(d))," · ",e.name)):[el("li",{},"No future dates in the current data.")]));
+}
+
+function fillSelect(sel,values,label=v=>v){for(const v of values)sel.append(el("option",{value:v},label(v)))}
+const noScoreOk=e=>{const l=e.eligibility.language;return !l||/optional|not required|no score|without/i.test(l)};
+
+function render(){
+  const q=$("#q").value.trim().toLowerCase(),t=$("#type").value,f=$("#funding").value,c=$("#country").value,lv=$("#level").value,ne=$("#noEnglish").checked;
+  const rows=DATA.filter(e=>(!t||e.type===t)&&(!f||fundKey(e)===f)&&(!c||e.country===c)
+    &&(!lv||!e.eligibility.level.length||e.eligibility.level.includes(lv))&&(!ne||noScoreOk(e))
+    &&(!q||JSON.stringify(e).toLowerCase().includes(q)));
+  $("#count").textContent=`${rows.length} of ${DATA.length} programs`+(ne?" (English score not required or not stated)":"");
+  $("#cards").replaceChildren(...rows.map(card));
+}
+
+function card(e){
+  const g=e.eligibility,lev=g.level.length?g.level.join(", "):"Level not stated";
+  const dl=el("dl",{});
+  const add=(k,v)=>{if(v)dl.append(el("dt",{},k),el("dd",{},v))};
+  add("Duration",e.duration);add("Timing (past calls)",e.typical_timing);add("Funding",e.funding_detail);
+  add("Min GPA",g.min_gpa?g.min_gpa.toFixed(2):null);add("English",g.language);add("Also",g.other);
+  add("Seen in posts",e.years_seen&&e.years_seen.join(", "));
+  const src=el("details",{},el("summary",{},`Sources (${e.sources.length})`),
+    el("ul",{},...e.sources.filter(s=>safeUrl(s.url)).map(s=>el("li",{},el("a",{href:s.url,target:"_blank",rel:"noopener"},s.title||s.url),s.date?` · ${s.date}`:""))));
+  const apply=safeUrl(e.apply_url);
+  return el("li",{class:"card"},
+    el("h2",{},e.name),
+    el("p",{class:"meta"},[e.host,e.country].filter(Boolean).join(" · ")),
+    el("div",{class:"badges"},el("span",{class:"badge"},TYPES[e.type]||e.type),el("span",{class:"badge f-"+fundKey(e)},FUND[fundKey(e)]),el("span",{class:"badge"},lev)),
+    dl,
+    apply?el("p",{},el("a",{class:"apply",href:apply,target:"_blank",rel:"noopener"},"Official application page ↗")):null,
+    src);
+}
+
+// deck navigation
+let slides=[],cur=0;
+function show(i){cur=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,k)=>s.classList.toggle("active",k===cur));$("#counter").textContent=`${cur+1} / ${slides.length}`}
+function setMode(){const m=location.hash.match(/^#s(\d+)$/);if(m)show(+m[1]-1);const ex=location.hash==="#explore";document.body.classList.toggle("exploring",ex);if(ex)$("#q").focus({preventScroll:true})}
+document.querySelectorAll("[data-go-explore]").forEach(b=>b.addEventListener("click",()=>location.hash="explore"));
+$("#toDeck").addEventListener("click",()=>{location.hash="";});
+$("#prev").addEventListener("click",()=>show(cur-1));$("#next").addEventListener("click",()=>show(cur+1));
+addEventListener("hashchange",setMode);
+addEventListener("keydown",ev=>{
+  const typing=/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+  if(document.body.classList.contains("exploring")){if(ev.key==="Escape"&&!typing)location.hash="";return}
+  if(ev.target.tagName==="BUTTON"&&(ev.key===" "||ev.key==="Enter"))return;
+  if(["ArrowRight","PageDown"," "].includes(ev.key)){ev.preventDefault();show(cur+1)}
+  else if(["ArrowLeft","PageUp"].includes(ev.key)){ev.preventDefault();show(cur-1)}
+  else if(ev.key==="Home")show(0);else if(ev.key==="End")show(slides.length-1);
+  else if(ev.key==="e"||ev.key==="E")location.hash="explore";
+});
+
+slides=[...document.querySelectorAll(".slide")];show(0);setMode();
+fetch("data/opportunities.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  DATA=d.sort((a,b)=>(b.sources.map(s=>s.date||"").sort().pop()||"").localeCompare(a.sources.map(s=>s.date||"").sort().pop()||""));
+  fillSelect($("#type"),Object.keys(TYPES).filter(t=>DATA.some(e=>e.type===t)),t=>TYPES[t]);
+  fillSelect($("#country"),[...new Set(DATA.map(e=>e.country).filter(Boolean))].sort());
+  buildSlides();render();
+  for(const id of["q","type","funding","country","level","noEnglish"])$("#"+id).addEventListener("input",render);
+  $("#filters").addEventListener("reset",()=>setTimeout(render));
+}).catch(err=>{$("#count").textContent="Could not load data/opportunities.json ("+err.message+"). Serve the folder over HTTP, e.g. python3 -m http.server.";});
+</script>
+</body>
+</html>
