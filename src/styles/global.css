@@ -1,0 +1,28 @@
+/* VOICE work: a reference students and staff come back to
+   IDEA an airline route map out of Yogyakarta
+   PICTURE world map, arcs from UGM to every host city, dot size = programs
+   COLOUR white ground, ink, route blue, UGM red for origin and focus, green/amber/red for funding
+   TYPE Figtree 800 for titles, Figtree for text
+   LAYOUT laptop: title and figures across the top, map full width, then filters and cards; phone: title, map, figures, filters, cards */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#101418,#e9edf0);--muted:light-dark(#4d5a64,#a5b1ba);
+  --line:light-dark(#dfe4e8,#2a323a);--panel:light-dark(#f4f6f8,#161b21);--land:light-dark(#e2e7eb,#252d35);
+  --route:light-dark(#0a5cff,#5b93ff);--accent:light-dark(#e6261f,#ff5a52);
+  --full:light-dark(#00804a,#3ccb86);--partial:light-dark(#8a5d00,#ffc24a);--self:light-dark(#b3261e,#ff7a72);--none:var(--muted);
+  --font:"Figtree Variable",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--font);overflow-x:clip}
+a{color:var(--route)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+img{max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+.btn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.5rem 1rem;border-radius:8px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:600 15px var(--font);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--panel)}
+.btn.primary{background:var(--route);border-color:var(--route);color:#fff}
+.nowrap{white-space:nowrap}

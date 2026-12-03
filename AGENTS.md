@@ -3,18 +3,23 @@
 Guidance for coding agents working in this repo. Read `PRD.md` first.
 
 ## What this is
-A static page for a 15-minute talk at BIOSYNC 2026 (Fakultas Biologi UGM, 11 Dec 2026). It is a slide deck and a filterable database of **outgoing** student mobility opportunities.
+A static Astro site for a 15-minute talk at BIOSYNC 2026 (Fakultas Biologi UGM, 11 Dec 2026). The home page is a filterable explorer of **outgoing** student mobility opportunities; `/talk/` is the slide deck.
 
 ## Layout
 ```
-index.html               deck + explorer, vanilla HTML/CSS/JS, no build step
-data/opportunities.json  curated database (source of truth for the page)
+src/pages/index.astro    explorer (home page) with the route-map hero
+src/pages/talk.astro     slide deck
+src/components/RouteMap.astro  world map drawn at build time (d3-geo + world-atlas)
+src/lib/data.js          loads data/opportunities.json, labels, host-city coordinates
+public/                  qr.svg (points to the site root), favicon
+data/opportunities.json  curated database (source of truth for the site)
 data/raw_posts.json      raw API hits from gather.py (input for curation, not used by the page)
 scripts/gather.py        pulls posts from the WordPress REST APIs
 ```
 
 ## Rules
-- **No build tools, frameworks or npm.** Plain files that open from a static server. Python scripts use the standard library only.
+- **Astro only.** Pages are static Astro output; keep client JS small and dependency-free (the map is drawn at build time). Pin npm versions exactly. Python scripts use the standard library only.
+- A new host country needs an entry in `CITY` in `src/lib/data.js` so the map can draw its route.
 - **Never invent data.** Every field in `opportunities.json` must come from a linked source. If the source doesn't say, use `null`. Every entry needs at least one `sources[].url`.
 - **Outgoing only.** Skip incoming programs, MoU signings, visits by foreign delegations and research-only news.
 - Follow the schema in `PRD.md §5` exactly. Enum values: `type`, `funding`, `eligibility.level`.
@@ -31,11 +36,12 @@ scripts/gather.py        pulls posts from the WordPress REST APIs
 ## Run
 ```bash
 python3 scripts/gather.py          # refresh data/raw_posts.json
-python3 -m http.server 8000        # open http://localhost:8000
+npm ci && npm run dev              # open http://localhost:4321/biosync/
+npm run build                      # static site in dist/
 ```
-`fetch()` of the JSON does not work from `file://`, so use the server.
+Pushing to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`.
 
 ## Checks before committing
 - `python3 -c "import json;json.load(open('data/opportunities.json'))"` parses.
 - Every entry has `id`, `name`, `type`, `sources` (non-empty), and its enums are valid.
-- Load the page locally: slides navigate, filters return results, no console errors.
+- `npm run build` passes; the explorer filters return results and `/talk/` navigates with the arrow keys.

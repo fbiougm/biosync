@@ -80,21 +80,21 @@ Rules: values are copied or summarised from the source, never guessed. Missing f
 
 ## 6. Product: the page
 
-Single `index.html` with no build step. It loads `data/opportunities.json` with `fetch`.
+Static Astro site (built by GitHub Actions, served by GitHub Pages). The home page is the explorer, headed by a world map with routes from UGM to each host country; the talk is at `/talk/`. Both are built from `data/opportunities.json`.
 
-### Deck mode (default, ~15 min, ~8 slides)
+### Talk (`/talk/`, ~15 min, 8 slides)
 1. Title: "Growing Beyond: Mobility Opportunities for Biology Students" plus a QR code to the page
 2. Why mobility (1 slide, no essay)
 3. The menu: program types (short-term / exchange / double degree / internship & research / conference), with typical duration and cost. Numbers come from the database
 4. Who pays: funding sources (IISMA, OIA UGM, host-funded such as Sakura Science/JASSO, faculty, self-funded)
 5. Am I eligible? Common requirements: GPA, English test (IELTS/TOEFL), semester, letters
 6. Calendar: when calls usually open, by month, taken from `typical_timing` / source dates
-7. **Live explorer** (switches to browse mode)
+7. **Live explorer:** QR code and a link to the home page
 8. How to start: where to watch (OIA, faculty news, Instagram), contacts (`pc.mobility@ugm.ac.id`), a 3-step plan for this semester
 
-Navigation: ← / → / space, slide counter, `E` jumps to the explorer.
+Navigation: ← / → / space, Home / End, slide counter, `#sN` in the URL, `E` opens the explorer.
 
-### Browse mode (explorer)
+### Explorer (home page, `/`)
 - Cards or a table of opportunities
 - Filters: type, funding, level (S1/S2/S3), country, plus a text search
 - "Am I eligible?" quick filter: pick your level, and optionally say whether you have an English score
@@ -115,7 +115,7 @@ Slides and UI in English with Indonesian terms where students know them better (
 | — | Talk | 11 Dec, 14:37 |
 
 ## 8. Decisions (were open questions)
-1. **Hosting:** GitHub Pages from the public repo. The QR code points at the Pages URL.
+1. **Hosting:** GitHub Pages from the public repo, built with Astro by GitHub Actions. The QR code points at the site root (the explorer).
 2. **Talk language:** English.
 3. **Programs outside the two sources:** included. Host websites (e.g. KAUST, OIST, Amgen Scholars) count as sources; the OIA Biology Notion page is gathered too.
 4. **Branding:** UGM logo is allowed on slides.

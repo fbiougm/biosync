@@ -1,0 +1,65 @@
+---
+// Route map drawn at build time: land from world-atlas, one arc from UGM to each host country.
+import { geoNaturalEarth1, geoPath, geoCentroid } from "d3-geo";
+import { feature, mesh } from "topojson-client";
+import world from "world-atlas/countries-110m.json";
+import { countries, CITY, UGM } from "../lib/data.js";
+
+const { linkBase = null } = Astro.props; // when set, each destination links to the explorer filtered by country
+const W = 1200, H = 560;
+const all = feature(world, world.objects.countries);
+const land = { type: "FeatureCollection", features: all.features.filter((f) => f.properties.name !== "Antarctica") };
+const proj = geoNaturalEarth1().rotate([-30, 0]).fitExtent([[10, 10], [W - 10, H - 10]], land);
+const path = geoPath(proj);
+const landD = path(land);
+const borders = path(mesh(world, world.objects.countries, (a, b) => a !== b));
+const [ox, oy] = proj(UGM);
+const byName = new Map(all.features.map((f) => [f.properties.name, f]));
+// label placement for the busier destinations: [dx, dy, anchor]
+const LABEL = { Japan: [12, 5, "start"], Germany: [10, -8, "start"], "United Kingdom": [-10, 0, "end"], Netherlands: [-6, -14, "end"],
+  Australia: [12, 5, "start"], Malaysia: [-10, 16, "end"] };
+const dests = countries.map(([name, n]) => {
+  const c = CITY[name];
+  const [x, y] = proj(c ? [c[1], c[2]] : geoCentroid(byName.get(name)));
+  const dx = x - ox, dy = y - oy, d = Math.hypot(dx, dy) || 1;
+  const bend = Math.min(0.32, 60 / d + 0.12) * d; // lift each arc above the straight line
+  const nx = -dy / d, ny = dx / d, s = ny > 0 ? -1 : 1;
+  const cx = (ox + x) / 2 + nx * bend * s, cy = (oy + y) / 2 + ny * bend * s;
+  return { name, n, city: c ? c[0] : name, x, y, arc: `M${ox},${oy} Q${cx},${cy} ${x},${y}`, r: 4 + Math.sqrt(n) * 2.6, label: LABEL[name] };
+});
+const href = (name) => linkBase && `${linkBase}?country=${encodeURIComponent(name)}#programs`;
+---
+<svg class="routemap" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="map-title">
+  <title id="map-title">Map of host countries with a route from UGM Yogyakarta to each</title>
+  <path d={landD} class="land" />
+  <path d={borders} class="borders" />
+  <g class="arcs">
+    {dests.map((d, i) => <path d={d.arc} style={`--i:${i};stroke-width:${1.2 + Math.sqrt(d.n) * 0.7}`} />)}
+  </g>
+  <g class="dests">
+    {dests.map((d) => {
+      const dot = <><circle cx={d.x} cy={d.y} r={d.r} /><title>{`${d.name} (${d.city}): ${d.n} program${d.n > 1 ? "s" : ""}`}</title>
+        {d.label && <text class="lbl" x={d.x + d.label[0]} y={d.y + d.label[1]} text-anchor={d.label[2]}>{`${d.name} ${d.n}`}</text>}</>;
+      return href(d.name) ? <a href={href(d.name)} aria-label={`${d.name}: ${d.n} programs`}>{dot}</a> : <g>{dot}</g>;
+    })}
+  </g>
+  <g class="origin">
+    <circle cx={ox} cy={oy} r="9" />
+    <text class="lbl strong" x={ox + 14} y={oy + 22}>UGM Yogyakarta</text>
+  </g>
+</svg>
+
+<style>
+  .routemap { display: block; width: 100%; height: auto; }
+  .land { fill: var(--land); }
+  .borders { fill: none; stroke: var(--bg); stroke-width: 0.7; }
+  .arcs path { fill: none; stroke: var(--route); stroke-linecap: round; opacity: 0.85; stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw 1.4s ease-out forwards; animation-delay: calc(var(--i) * 60ms); }
+  .dests circle { fill: var(--route); stroke: var(--bg); stroke-width: 2; }
+  .dests a:hover circle, .dests a:focus circle { fill: var(--accent); }
+  .origin circle { fill: var(--accent); stroke: var(--bg); stroke-width: 3; }
+  .lbl { font: 600 17px var(--font); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; }
+  .lbl.strong { font-weight: 800; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .arcs path { animation: none; stroke-dashoffset: 0; } }
+  @media (max-width: 600px) { .dests .lbl { display: none; } }
+</style>

@@ -1,0 +1,201 @@
+---
+import Base from "../layouts/Base.astro";
+import RouteMap from "../components/RouteMap.astro";
+import { programs, TYPES, FUND, fundKey, stats, countries, datesIn, safeUrl } from "../lib/data.js";
+
+const base = import.meta.env.BASE_URL;
+const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, e }))).sort((a, b) => a.d.localeCompare(b.d));
+const noScoreOk = (e) => !e.eligibility.language || /optional|not required|no score|without/i.test(e.eligibility.language);
+const typesUsed = Object.keys(TYPES).filter((t) => programs.some((e) => e.type === t));
+const years = (e) => e.years_seen && e.years_seen.join(", ");
+---
+<Base title="UGM Biology Mobility Explorer">
+  <header class="top wrap">
+    <p class="brand"><b>BIOSYNC 2026</b> · Faculty of Biology, Universitas Gadjah Mada</p>
+    <a class="btn" href={`${base}talk/`}>Present the talk</a>
+  </header>
+
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="intro">
+      <h1 id="hero-title">Where UGM Biology students can go</h1>
+      <p class="lede">{stats.programs} outgoing programs in {stats.countries} countries, from one-week summer schools to doctoral double degrees. Each one comes from a UGM or host-university post.</p>
+    </div>
+    <dl class="figures">
+      <div><dt>Programs</dt><dd>{stats.programs}</dd></div>
+      <div><dt>Countries</dt><dd>{stats.countries}</dd></div>
+      <div><dt>Fully funded</dt><dd>{stats.full}</dd></div>
+      <div><dt>Open to S1 · S2 · S3</dt><dd class="nowrap">{stats.level("S1")} · {stats.level("S2")} · {stats.level("S3")}</dd></div>
+    </dl>
+    <figure class="map">
+      <RouteMap linkBase={base} />
+      <figcaption>Each arc runs from UGM to a host city; bigger dots mean more programs. Select a dot to list its programs. Most come from Japan ({countries[0][1]}).</figcaption>
+    </figure>
+  </section>
+
+  {soon.length > 0 && (
+    <section class="soon wrap" aria-labelledby="soon-title" hidden>
+      <h2 id="soon-title">Dates in the latest calls</h2>
+      <ol>
+        {soon.map(({ d, e }) => <li data-date={d}><time datetime={d}>{fmt(d)}</time><a href={`#${e.id}`}>{e.name}</a></li>)}
+      </ol>
+      <p class="small">Taken from each program's most recent post. Check the official page before you apply.</p>
+    </section>
+  )}
+
+  <section id="programs" class="wrap" aria-labelledby="programs-title">
+    <div class="list-head">
+      <h2 id="programs-title">Programs</h2>
+      <p class="small">These are past and recent calls, not a list of open deadlines. Use them to see what comes back and when.</p>
+    </div>
+    <form id="filters" class="filters" role="search" onsubmit="return false">
+      <label class="grow">Search<input id="q" type="search" placeholder="Japan, marine, Leeds…" autocomplete="off" /></label>
+      <label>Level<select id="level"><option value="">Any level</option><option value="S1">S1 bachelor's</option><option value="S2">S2 master's</option><option value="S3">S3 doctoral</option></select></label>
+      <label>Type<select id="type"><option value="">All types</option>{typesUsed.map((t) => <option value={t}>{TYPES[t]}</option>)}</select></label>
+      <label>Funding<select id="funding"><option value="">Any funding</option>{Object.entries(FUND).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <label>Country<select id="country"><option value="">All countries</option>{countries.map(([c]) => c).sort().map((c) => <option value={c}>{c}</option>)}</select></label>
+      <label class="check"><input id="noeng" type="checkbox" /> No English score yet</label>
+      <button class="btn" type="reset">Clear</button>
+    </form>
+    <p id="count" class="count" aria-live="polite">{programs.length} programs</p>
+
+    <ul id="cards" class="cards">
+      {programs.map((e) => {
+        const g = e.eligibility, fk = fundKey(e), apply = safeUrl(e.apply_url);
+        const text = [e.name, e.host, e.country, e.duration, g.other, g.language, TYPES[e.type], e.funding_detail].filter(Boolean).join(" ").toLowerCase();
+        return (
+          <li class="card" id={e.id} data-type={e.type} data-fund={fk} data-country={e.country || ""} data-levels={g.level.join(" ")} data-noeng={noScoreOk(e) ? "1" : ""} data-text={text}>
+            <div class="card-top">
+              <span class="type">{TYPES[e.type]}</span>
+              <span class={`fund f-${fk}`}>{FUND[fk]}</span>
+            </div>
+            <h3>{e.name}</h3>
+            <p class="where">{[e.host, e.country].filter(Boolean).join(" · ")}</p>
+            <dl class="facts">
+              <dt>Level</dt><dd>{g.level.length ? g.level.join(", ") : "Not stated"}</dd>
+              {e.duration && <><dt>Duration</dt><dd>{e.duration}</dd></>}
+              {e.typical_timing && <><dt>Timing</dt><dd>{e.typical_timing}</dd></>}
+              {e.funding_detail && <><dt>Funding</dt><dd>{e.funding_detail}</dd></>}
+              {g.min_gpa && <><dt>Min GPA</dt><dd>{g.min_gpa.toFixed(2)}</dd></>}
+              {g.language && <><dt>English</dt><dd>{g.language}</dd></>}
+              {g.other && <><dt>Also</dt><dd>{g.other}</dd></>}
+              {years(e) && <><dt>In posts</dt><dd>{years(e)}</dd></>}
+            </dl>
+            <div class="card-foot">
+              {apply && <a class="apply" href={apply} target="_blank" rel="noopener">Official page ↗</a>}
+              <details>
+                <summary>Sources ({e.sources.length})</summary>
+                <ul>{e.sources.filter((s) => safeUrl(s.url)).map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.title || s.url}</a>{s.date && <span class="small"> · {s.date}</span>}</li>)}</ul>
+              </details>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+    <p id="empty" class="empty" hidden>No program matches these filters. Try clearing one.</p>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><h2>Where to watch</h2><p><a href="https://oia.ugm.ac.id">oia.ugm.ac.id</a> · <a href="https://biologi.ugm.ac.id">biologi.ugm.ac.id</a> · <a href="https://oiabiologyugm.notion.site">OIA Biology on Notion</a></p></div>
+      <div><h2>Who to ask</h2><p><a href="mailto:oia.biology@ugm.ac.id">oia.biology@ugm.ac.id</a> (Faculty of Biology) · <a href="mailto:pc.mobility@ugm.ac.id">pc.mobility@ugm.ac.id</a> (OIA UGM)</p></div>
+      <div><h2>About the data</h2><p>Curated from posts dated 2022 onward. Missing details are left blank, never guessed. Corrections: <a href="https://github.com/fbiougm/biosync">github.com/fbiougm/biosync</a></p></div>
+    </div>
+  </footer>
+</Base>
+
+<script>
+  const $ = (s) => document.querySelector(s);
+  const today = new Date().toLocaleDateString("en-CA"); // local YYYY-MM-DD
+  const soon = document.querySelector(".soon");
+  if (soon) {
+    const items = [...soon.querySelectorAll("li")];
+    items.forEach((li, i) => (li.hidden = li.dataset.date < today || items.slice(0, i).some((p) => !p.hidden && p.querySelector("a").href === li.querySelector("a").href)));
+    const shown = items.filter((li) => !li.hidden);
+    shown.slice(8).forEach((li) => (li.hidden = true));
+    soon.hidden = shown.length === 0;
+  }
+
+  const cards = [...document.querySelectorAll(".card")];
+  const ids = ["q", "level", "type", "funding", "country", "noeng"];
+  const params = new URLSearchParams(location.search);
+  for (const id of ids) if (params.has(id)) { const el = $("#" + id); el.type === "checkbox" ? (el.checked = params.get(id) === "1") : (el.value = params.get(id)); }
+
+  function apply() {
+    const q = $("#q").value.trim().toLowerCase(), lv = $("#level").value, t = $("#type").value, f = $("#funding").value, c = $("#country").value, ne = $("#noeng").checked;
+    let n = 0;
+    for (const el of cards) {
+      const d = el.dataset;
+      const ok = (!t || d.type === t) && (!f || d.fund === f) && (!c || d.country === c) && (!lv || !d.levels || d.levels.split(" ").includes(lv)) && (!ne || d.noeng) && (!q || d.text.includes(q));
+      el.hidden = !ok; n += ok;
+    }
+    $("#count").textContent = `${n} of ${cards.length} programs` + (lv ? " (programs that don't state a level are included)" : "");
+    $("#empty").hidden = n > 0;
+    const p = new URLSearchParams();
+    for (const id of ids) { const el = $("#" + id); const v = el.type === "checkbox" ? (el.checked ? "1" : "") : el.value; if (v) p.set(id, v); }
+    history.replaceState(null, "", (p.size ? "?" + p : location.pathname) + location.hash);
+  }
+  for (const id of ids) $("#" + id).addEventListener("input", apply);
+  $("#filters").addEventListener("reset", () => setTimeout(apply));
+  apply();
+</script>
+
+<style>
+  .top { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding-block: 14px; border-bottom: 1px solid var(--line); }
+  .brand { margin: 0; color: var(--muted); font-size: 15px; }
+  .brand b { color: var(--ink); }
+  .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px 48px; padding-block: 32px 8px; align-items: end; }
+  h1 { font-size: clamp(32px, 4.6vw, 52px); font-weight: 800; max-width: 14ch; }
+  .lede { font-size: 18px; color: var(--muted); max-width: 52ch; margin: 14px 0 0; }
+  .figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; margin: 0; }
+  .figures div { border-top: 3px solid var(--ink); padding-top: 6px; }
+  .figures div:first-child { border-color: var(--route); }
+  .figures dt { font-size: 14px; color: var(--muted); }
+  .figures dd { margin: 0; font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .map { grid-column: 1 / -1; margin: 8px 0 0; }
+  .map figcaption { font-size: 14px; color: var(--muted); margin-top: 4px; }
+  .soon { padding-block: 24px; }
+  .soon h2, .list-head h2, .foot h2 { font-size: 24px; font-weight: 800; }
+  .soon ol { list-style: none; padding: 0; margin: 12px 0 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 8px 24px; }
+  .soon li { display: grid; grid-template-columns: max-content 1fr; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .soon time { font-weight: 800; color: var(--accent); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .soon a { color: var(--ink); text-decoration: none; }
+  .soon a:hover { text-decoration: underline; }
+  .small { font-size: 14px; color: var(--muted); }
+  #programs { padding-block: 24px 48px; scroll-margin-top: 8px; }
+  .list-head { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: baseline; }
+  .list-head p { margin: 0; }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 16px 0 8px; padding: 14px; background: var(--panel); border-radius: 10px; position: sticky; top: 0; z-index: 2; }
+  .filters label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 600; }
+  .filters .grow { flex: 1 1 14rem; }
+  .filters input[type=search], .filters select { font: 16px var(--font); min-height: 44px; padding: 0 10px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); }
+  .filters label.check { flex-direction: row; align-items: center; min-height: 44px; font-weight: 500; }
+  .filters input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--route); }
+  .count { font-weight: 700; margin: 8px 0 12px; }
+  .cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 16px; }
+  .card { border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px; background: var(--bg); scroll-margin-top: 120px; }
+  .card:target { outline: 3px solid var(--route); }
+  .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13px; font-weight: 700; }
+  .type { color: var(--muted); }
+  .fund { padding: 1px 8px; border-radius: 999px; border: 1.5px solid currentColor; }
+  .f-full { color: var(--full); } .f-partial { color: var(--partial); } .f-self { color: var(--self); } .f-none { color: var(--none); }
+  .card h3 { font-size: 19px; font-weight: 800; letter-spacing: -.01em; }
+  .where { margin: 0; color: var(--muted); font-size: 15px; }
+  .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 4px 0 0; font-size: 15px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; overflow-wrap: anywhere; }
+  .card-foot { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; border-top: 1px solid var(--line); font-size: 15px; }
+  .apply { font-weight: 700; }
+  details summary { cursor: pointer; color: var(--muted); }
+  details ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+  .empty { padding: 24px; text-align: center; background: var(--panel); border-radius: 10px; }
+  .foot { background: var(--panel); padding-block: 32px; }
+  .foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 24px; }
+  .foot h2 { font-size: 17px; margin-bottom: 6px; }
+  .foot p { margin: 0; font-size: 15px; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: minmax(0, 1fr); }
+    .map { grid-row: 2; }
+    .filters { position: static; }
+  }
+</style>
