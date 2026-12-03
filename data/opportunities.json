@@ -1,0 +1,1644 @@
+[
+ {
+  "id": "kaust-vsrp",
+  "name": "KAUST Visiting Student Research Program (VSRP) Internship",
+  "type": "internship",
+  "host": "King Abdullah University of Science and Technology (KAUST)",
+  "country": "Saudi Arabia",
+  "duration": "2–6 months",
+  "typical_timing": "Rolling, all year round; start and end dates chosen by the student",
+  "funding": "full",
+  "funding_detail": "Tuition covered, USD 1000 monthly stipend, private bedroom/bathroom, return airfare; no application fee",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": 3.5,
+   "language": "IELTS 6.5 (min 6 per section), TOEFL 4.5 (min 4), PTE 64, Cambridge 176, or Duolingo 110; can apply without a score, required if accepted",
+   "other": "STEM, 3rd-year bachelor's or above, or master's; graduates within one year of start may apply. Apply to one of 100+ faculty projects; 1 recommendation letter from a faculty member. Current PhD candidates, KAUST students and alumni not eligible"
+  },
+  "scheme": "External",
+  "apply_url": "https://admissions.kaust.edu.sa/info-and-contact/apply",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Internship Opportunities | KAUST Admissions",
+    "url": "https://admissions.kaust.edu.sa/study/internships",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "vbc-summer-school",
+  "name": "Vienna BioCenter Summer School (Open Program and Talents for Future)",
+  "type": "research",
+  "host": "Vienna BioCenter (Aithyra, CeMM, GMI, IMBA, IMP, Max Perutz Labs)",
+  "country": "Austria",
+  "duration": "9 weeks (Open Program); 3 months (Talents for Future)",
+  "typical_timing": "2027 call: portal opens 2026-11-17, closes 2027-01-11 23:00 CET. Open Program 1 Jul – 31 Aug 2027 (full attendance required); Talents for Future 1 Jun – 31 Aug 2027",
+  "funding": "full",
+  "funding_detail": "Monthly stipend ~€820 net, free student accommodation, Vienna transport card, travel reimbursement, visa costs; medical insurance via employment contract; no application fee",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": "Good working level of English (no score stated)",
+   "other": "At least 2 full years of university study completed before 30 June 2027 and still enrolled (year 3–4 of a bachelor's or first year of a master's); life science degree with lab training in molecular or cellular biology (zoology, agriculture, pharmacy, food science and veterinary medicine do not qualify); no PhD. Open Program needs at least 3 months of lab or research experience. Indonesia is eligible for the Talents for Future track, which needs no prior lab experience"
+  },
+  "scheme": "External",
+  "apply_url": "https://training.vbc.ac.at/how-to-apply/",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Vienna BioCenter Summer School",
+    "url": "https://training.vbc.ac.at/summer-school/",
+    "date": null
+   },
+   {
+    "title": "Talents for Future",
+    "url": "https://training.vbc.ac.at/summer-school/talents-for-future/",
+    "date": null
+   },
+   {
+    "title": "How to Apply | Vienna BioCenter Summer School",
+    "url": "https://training.vbc.ac.at/how-to-apply/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "oist-research-internship",
+  "name": "OIST Research Internship",
+  "type": "internship",
+  "host": "Okinawa Institute of Science and Technology (OIST)",
+  "country": "Japan",
+  "duration": "4–6 months",
+  "typical_timing": "Two rounds a year. Spring 2027 round closed 2026-10-15 (internship Apr–Sep 2027); Fall 2027 round closes 2027-04-15 (internship Oct 2027 – Mar 2028). Schedule tentative",
+  "funding": "full",
+  "funding_detail": "Round-trip air ticket, furnished accommodation, internship allowance 2,400 JPY per working day, shuttle bus pass, visa (CoE) support. Application fee 5,000 JPY, non-refundable",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": "English score optional, not required",
+   "other": "Last two years of a bachelor's, any year of a master's, or bachelor's/master's graduates; no current or graduated PhD students. Needs approval from home institution; 1–3 recommendation letters from professorial-level faculty"
+  },
+  "scheme": "External",
+  "apply_url": "https://graduateschool.oist.jp/apply/",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Apply to Research Internship | OIST",
+    "url": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+    "date": null
+   },
+   {
+    "title": "OIST Research Internship Program Description",
+    "url": "https://www.oist.jp/admissions/research-internship/program-description",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "amgen-scholars-nus",
+  "name": "Amgen Scholars Program at the National University of Singapore",
+  "type": "research",
+  "host": "National University of Singapore (Biological Sciences and School of Medicine labs)",
+  "country": "Singapore",
+  "duration": "About 2 months: research attachment 31 May – 30 Jul 2027, then Asia symposium in Kyoto 3–5 Aug 2027",
+  "typical_timing": "2027 call: opens 2026-11-01, closes 2027-02-01 18:00 SGT; results from mid-March 2027; arrive Singapore 30 May 2027. Timeline may change",
+  "funding": "full",
+  "funding_detail": "Stipend with housing, travel grant to and from Singapore, travel to the Asia symposium in Japan",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL iBT 72, IELTS 5.5, Cambridge FCE, or TOEIC (1095 / L&R 785 / S&W 310) if not a native English speaker",
+   "other": "Undergraduates only, at a university in Asia; first year completed, not graduating before the program and returning for at least one more semester; strong academic record; interest in a PhD; referee letters required. NUS especially welcomes applicants from Southeast Asia"
+  },
+  "scheme": "External",
+  "apply_url": "https://forms.cloud.microsoft/r/GPgsAXtkiV",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Amgen Scholars Program | NUS Department of Biological Sciences",
+    "url": "https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program/",
+    "date": null
+   },
+   {
+    "title": "Asia – Amgen Scholars",
+    "url": "https://amgenscholars.com/asia",
+    "date": null
+   },
+   {
+    "title": "National University of Singapore – Amgen Scholars",
+    "url": "https://amgenscholars.com/university/national-university-of-singapore/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "amgen-scholars-utokyo",
+  "name": "UTokyo Amgen Scholars Program",
+  "type": "research",
+  "host": "The University of Tokyo",
+  "country": "Japan",
+  "duration": "8 weeks in the lab (3 Jun – 30 Jul 2027), then Asia symposium at Kyoto University 3–5 Aug 2027",
+  "typical_timing": "2027 call: online application 2026-11-01 to 2027-02-01 15:00 JST; about 10 places. Late submissions not accepted",
+  "funding": "full",
+  "funding_detail": "Accommodation near Hongo/Yayoi campus, round-trip airfare, symposium costs, stipend JPY 280,000 (also covers local transport). Own health and travel insurance required",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL iBT 72, IELTS 5.5, Cambridge FCE, or TOEIC (1095 / L&R 785 / S&W 310) if English is not your first language and your degree is not taught in English (TOEFL ITP not accepted)",
+   "other": "Undergraduates only, at a university in Asia; first year completed, not graduating before the program and returning for at least one more semester; strong academic record; interest in a PhD. Do not contact host labs directly"
+  },
+  "scheme": "External",
+  "apply_url": "https://admissions-office.net/en/applicant/sign_up",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "UTokyo Amgen Scholars Program",
+    "url": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html",
+    "date": null
+   },
+   {
+    "title": "[Japan] University of Tokyo – Amgen Scholars Program 2026",
+    "url": "https://oia.ugm.ac.id/2025/12/18/japan-university-of-tokyo-amgen-scholars-program-2026/",
+    "date": "2025-12-18"
+   }
+  ]
+ },
+ {
+  "id": "amgen-scholars-kyoto",
+  "name": "Kyoto University Amgen Scholars Program",
+  "type": "research",
+  "host": "Kyoto University",
+  "country": "Japan",
+  "duration": "9 weeks (4 Jun – 5 Aug 2027): 8 weeks of full-time lab research plus the Asia symposium",
+  "typical_timing": "2027 call: online application 2026-11-01 15:00 JST to 2027-02-01 15:00 JST; results late March 2027; about 10 places",
+  "funding": "full",
+  "funding_detail": "Economy airfare to Osaka, accommodation in Kyoto, scholarship JPY 180,000 (in two parts). Own health insurance and Kyoto University Co-op Liability Insurance required",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL iBT 72, IELTS 5.5, Cambridge FCE, or TOEIC (1095 / L&R 785 / S&W 310) if English is not your first language and your degree is not taught in English",
+   "other": "Undergraduates only, at a university in Asia; first year completed, not graduating before the program and returning for at least one more semester; strong academic record; interest in a PhD. Master's and doctoral students not eligible. Do not contact prospective supervisors directly"
+  },
+  "scheme": "External",
+  "apply_url": "https://internationalstudent.opir.kyoto-u.ac.jp/",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Kyoto University Amgen Scholars Program",
+    "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/",
+    "date": null
+   },
+   {
+    "title": "ASP 2027 Application Guidelines (PDF)",
+    "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/themes/kyoto_un/images/ASP2027_Application_Guidelines.pdf",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "amgen-scholars-tsinghua",
+  "name": "Amgen Scholars Program at Tsinghua University",
+  "type": "research",
+  "host": "Tsinghua University",
+  "country": "China",
+  "duration": "8 weeks of lab research (program 4 Jun – 5 Aug 2027)",
+  "typical_timing": "2027 application deadline 2027-02-01",
+  "funding": "full",
+  "funding_detail": "Stipend, round-trip air travel to Beijing, summer session tuition, on-campus housing and meal allowance",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL iBT 72, IELTS 5.5, Cambridge FCE, or TOEIC (1095 / L&R 785 / S&W 310) if not a native English speaker",
+   "other": "Undergraduates only, at a university in Asia; first year completed, not graduating before the program and returning for at least one more semester; strong academic record; interest in a PhD"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Tsinghua University (China) – Amgen Scholars",
+    "url": "https://amgenscholars.com/university/tsinghua-university/",
+    "date": null
+   },
+   {
+    "title": "Asia – Amgen Scholars",
+    "url": "https://amgenscholars.com/asia",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "amgen-scholars-iiit-hyderabad",
+  "name": "Amgen Scholars Program at IIIT Hyderabad",
+  "type": "research",
+  "host": "International Institute of Information Technology, Hyderabad (IIIT Hyderabad)",
+  "country": "India",
+  "duration": "8 weeks (7 Jun – 1 Aug 2027), then Asia symposium in Kyoto 2–5 Aug 2027",
+  "typical_timing": "2027 call: applications 2026-11-01 to 2027-02-01; about 10 places",
+  "funding": "full",
+  "funding_detail": "Stipend, on-campus accommodation and travel support",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL iBT 72, IELTS 5.5, Cambridge FCE, or TOEIC (1095 / L&R 785 / S&W 310) if not a native English speaker",
+   "other": "Undergraduates only, at a university in Asia; first year completed, not graduating before the program and returning for at least one more semester; strong academic record; interest in a PhD. Focus is AI/ML for healthcare, drug design and discovery, so suits students with computational interests"
+  },
+  "scheme": "External",
+  "apply_url": "https://amgenscholars.iiit.ac.in/apply.html",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "Amgen Scholars Program at IIIT Hyderabad 2027",
+    "url": "https://amgenscholars.iiit.ac.in/",
+    "date": null
+   },
+   {
+    "title": "IIIT Hyderabad – Amgen Scholars",
+    "url": "https://amgenscholars.com/university/international-institution-of-information-technology-hyderabad/",
+    "date": null
+   },
+   {
+    "title": "Asia – Amgen Scholars",
+    "url": "https://amgenscholars.com/asia",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "utrip",
+  "name": "The University of Tokyo Research Internship Program (UTRIP)",
+  "type": "research",
+  "host": "Graduate School of Science, The University of Tokyo",
+  "country": "Japan",
+  "duration": "6 consecutive weeks, full time (summer)",
+  "typical_timing": "2027 call: applications 2026-11-12 to 2026-12-25 17:00 JST (recommendation form same deadline); results mid-March to early April 2027",
+  "funding": "partial",
+  "funding_detail": "Free housing plus a one-time GSS-UTRIP allowance of JPY 140,000 for students from Asian universities, meant to cover airfare and daily expenses; anything beyond that is self-paid. Own health insurance required",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "TOEFL, IELTS or equivalent if English is not your first language (no minimum stated; expired scores accepted)",
+   "other": "At least one full year of a bachelor's completed, enrolled in natural science or related field at a university outside Japan and returning to it afterwards; priority to 3rd-year students of 4-year degrees. Choose up to two host labs; recommendation required"
+  },
+  "scheme": "External",
+  "apply_url": "https://apps.adm.s.u-tokyo.ac.jp/UTRIP/",
+  "years_seen": null,
+  "sources": [
+   {
+    "title": "UTRIP – School of Science, The University of Tokyo",
+    "url": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+    "date": null
+   },
+   {
+    "title": "Apply Now (UTRIP 2027)",
+    "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/",
+    "date": null
+   },
+   {
+    "title": "Financial Support (2027)",
+    "url": "https://www.s.u-tokyo.ac.jp/en/utrip/financial-support/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "sakura-science-yamagata",
+  "name": "Sakura Science Program at Yamagata University",
+  "type": "short-term",
+  "host": "Faculty of Science, Yamagata University",
+  "country": "Japan",
+  "duration": "About 2 weeks (2027: 15–23 February)",
+  "typical_timing": "Selection Oct–Dec, program in February",
+  "funding": "partial",
+  "funding_detail": "Some places funded by scholarship, the rest self-funded (2027: 8 scholarship, 8 self-funded out of 65 applicants)",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": 3.0,
+   "language": "TOEFL ITP/IELTS/AcEPT equivalent to TOEFL ITP 450",
+   "other": "Active undergraduate of Faculty of Biology UGM who has not joined Sakura Science before; motivation letter, CV, valid passport"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "sources": [
+   {
+    "title": "Sakura Science Program",
+    "url": "https://oiabiologyugm.notion.site/33d262662fb8800ea5ddcd4a0e1aca37",
+    "date": null
+   },
+   {
+    "title": "Faculty of Biology UGM Holds Selection for Sakura Science Program 2027 in Collaboration with Yamagata University, Japan",
+    "url": "https://biologi.ugm.ac.id/en/2026/10/08/faculty-of-biology-ugm-holds-selection-for-sakura-science-program-2027-in-collaboration-with-yamagata-university-japan/",
+    "date": "2026-10-08"
+   },
+   {
+    "title": "Sakura Science Program 2026: 18 Members of UGM Faculty of Biology Participate in Academic Program at Yamagata University, Japan",
+    "url": "https://biologi.ugm.ac.id/en/2026/02/18/sakura-science-program-2026-18-members-of-ugm-faculty-of-biology-participate-in-academic-program-at-yamagata-university-japan/",
+    "date": "2026-02-18"
+   },
+   {
+    "title": "UGM Biology Students Participate in Sakura Science Program at Yamagata University, Japan",
+    "url": "https://biologi.ugm.ac.id/en/2025/02/27/ugm-biology-students-participate-in-sakura-science-program-at-yamagata-university-japan/",
+    "date": "2025-02-27"
+   },
+   {
+    "title": "Faculty of Biology UGM Holds Sakura Science Program 2025 Selection",
+    "url": "https://biologi.ugm.ac.id/en/2024/12/06/faculty-of-biology-ugm-holds-sakura-science-program-2025-selection/",
+    "date": "2024-12-06"
+   },
+   {
+    "title": "Briefing Meeting for Sakura Science Exchange Program 2025, Faculty of Biology UGM",
+    "url": "https://biologi.ugm.ac.id/en/2025/02/14/briefing-meeting-for-sakura-science-exchange-program-2025-faculty-of-biology-ugm/",
+    "date": "2025-02-14"
+   },
+   {
+    "title": "Faculty of Biology Universitas Gadjah Mada Participates in Sakura Science Program at Yamagata University",
+    "url": "https://biologi.ugm.ac.id/en/2024/02/20/faculty-of-biology-universitas-gadjah-mada-participates-in-sakura-science-program-at-yamagata-university/",
+    "date": "2024-02-20"
+   },
+   {
+    "title": "Sakura Science Program 2023: Final Day of Course",
+    "url": "https://biologi.ugm.ac.id/en/2023/02/23/sakura-science-2023-final-day-of-course/",
+    "date": "2023-02-23"
+   },
+   {
+    "title": "Faculty of Biology UGM Students Join The Sakura Science Program 2022 Yamagata University, Japan – Faculty of Biology UGM",
+    "url": "https://biologi.ugm.ac.id/en/2022/02/24/faculty-of-biology-ugm-students-join-the-sakura-science-program-2022-yamagata-university-japan-faculty-of-biology-ugm/",
+    "date": "2022-02-24"
+   }
+  ]
+ },
+ {
+  "id": "iisma",
+  "name": "Indonesian International Student Mobility Awards (IISMA)",
+  "type": "exchange",
+  "host": "Partner universities abroad (e.g. Glasgow, Groningen, UPenn, UBC, UC Davis, Queensland, Radboud, Korea University)",
+  "country": null,
+  "duration": null,
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": null
+  },
+  "scheme": "Kemdikbud (IISMA)",
+  "apply_url": null,
+  "years_seen": [
+   2022,
+   2024
+  ],
+  "sources": [
+   {
+    "title": "Four UGM Biology Faculty Students Have the Opportunity to Study Abroad through the Indonesian International Student Mobility (IISMA) Program in 2024",
+    "url": "https://biologi.ugm.ac.id/en/2024/04/05/four-ugm-biology-faculty-students-have-the-opportunity-to-study-abroad-through-the-indonesian-international-student-mobility-iisma-program-in-2024/",
+    "date": "2024-04-05"
+   },
+   {
+    "title": "Connecting Biology to Media, a story from Mutiara Wahyu Nirmalasari joining IISMA in Korea University",
+    "url": "https://biologi.ugm.ac.id/en/2022/12/09/connecting-biology-to-media-a-story-from-mutiara-wahyu-nirmalasari-joining-iisma-in-korea-university/",
+    "date": "2022-12-09"
+   },
+   {
+    "title": "Thariq Rahman Aly Shares His Experience Study Abroad to University of Queensland through IISMA Program",
+    "url": "https://biologi.ugm.ac.id/en/2022/10/28/thariq-rahman-aly-shares-his-experience-study-abroad-to-university-of-queensland-through-iisma-program/",
+    "date": "2022-10-28"
+   },
+   {
+    "title": "Adhelia Intan Sabhira and Her Story Studying Abroad to Radboud University, the Netherlands through IISMA Program",
+    "url": "https://biologi.ugm.ac.id/en/2022/10/28/adhelia-intan-sabhira-and-her-story-studying-abroad-to-radboud-university-the-netherlands-through-iisma-program/",
+    "date": "2022-10-28"
+   },
+   {
+    "title": "Bimo Rizki Abdusshamad, Biology Students Chosen to Participate in IISMA Activities at the University of California, Davis",
+    "url": "https://biologi.ugm.ac.id/en/2022/10/12/bimo-rizki-abdusshamad-biology-students-chosen-to-participate-in-iisma-activities-at-the-university-of-california-davis/",
+    "date": "2022-10-12"
+   },
+   {
+    "title": "BioSYNC: Sharing Alumni IISMA 2024",
+    "url": "https://biologi.ugm.ac.id/en/2024/06/24/biosync-sharing-alumni-iisma-2024-2/",
+    "date": "2024-06-24"
+   }
+  ]
+ },
+ {
+  "id": "anu-double-degree",
+  "name": "Double Degree (2+2) with ANU College of Science",
+  "type": "double-degree",
+  "host": "College of Science, Australian National University",
+  "country": "Australia",
+  "duration": "2 years at UGM + 2 years at ANU",
+  "typical_timing": "Start in the fall semester (first student started 2023/24)",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Undergraduate Biology (IUP); leads to ANU Bachelor of Science"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2022,
+   2023,
+   2025,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "Undergraduate - Australian National University",
+    "url": "https://oiabiologyugm.notion.site/33c262662fb88087bcdef614fbf36218",
+    "date": null
+   },
+   {
+    "title": "UGM–ANU Collaboration Produces First Graduate of Biology Double Degree Program",
+    "url": "https://biologi.ugm.ac.id/en/2025/08/26/ugm-anu-collaboration-produces-first-graduate-of-biology-double-degree-program/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "UGM–ANU Double Degree Program: Pathways to Global Academic Excellence",
+    "url": "https://biologi.ugm.ac.id/en/2026/01/28/ugm-anu-double-degree-program-pathways-to-global-academic-excellence-2/",
+    "date": "2026-01-28"
+   },
+   {
+    "title": "Double Degree Presentation by Australian National University, College of Science",
+    "url": "https://biologi.ugm.ac.id/en/2022/10/03/double-degree-presentation-by-australian-national-university-college-of-science/",
+    "date": "2022-10-03"
+   }
+  ]
+ },
+ {
+  "id": "leeds-double-degree",
+  "name": "Double Degree (2+2) with University of Leeds Faculty of Biological Sciences",
+  "type": "double-degree",
+  "host": "Faculty of Biological Sciences, University of Leeds",
+  "country": "United Kingdom",
+  "duration": "2 years at UGM + 2 years at Leeds (120 credits per year)",
+  "typical_timing": "Apply through UCAS: first deadline late January, second late June",
+  "funding": "partial",
+  "funding_detail": "Leeds scholarship of £2,500 per year for qualified students",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "Must meet Leeds English requirement or take a 6- or 10-week pre-sessional course",
+   "other": "Regular or IUP undergraduates; B.Sc. Biological Science, Biological Science (Biotechnology and Enterprise), Microbiology or Biology"
+  },
+  "scheme": "Faculty",
+  "apply_url": "https://www.ucas.com",
+  "years_seen": [
+   2024,
+   2025
+  ],
+  "sources": [
+   {
+    "title": "Undergraduate - University of Leeds",
+    "url": "https://oiabiologyugm.notion.site/33c262662fb88087bb51f6b92e26552d",
+    "date": null
+   },
+   {
+    "title": "7 Students from Faculty of Biology UGM Enroll in Double Degree Program at Leeds University",
+    "url": "https://biologi.ugm.ac.id/en/2024/10/22/7-students-from-faculty-of-biology-ugm-enroll-in-double-degree-program-at-leeds-university/",
+    "date": "2024-10-22"
+   },
+   {
+    "title": "Sharing Session Double Degree Program with University of Leeds, UK",
+    "url": "https://biologi.ugm.ac.id/en/2025/03/13/sharing-session-double-degree-program-with-university-of-leeds-uk-2/",
+    "date": "2025-03-13"
+   }
+  ]
+ },
+ {
+  "id": "dayeh-intense-double-degree",
+  "name": "INTENSE and Double Degree Program at Da-Yeh University",
+  "type": "double-degree",
+  "host": "Da-Yeh University",
+  "country": "Taiwan",
+  "duration": "3 years at UGM + 1 year at Da-Yeh + 1 year industry internship (3+1+1i)",
+  "typical_timing": "Selection interview in June (2026)",
+  "funding": "full",
+  "funding_detail": "INTENSE Program fully funded; graduates may get two years of work placement in Taiwanese industry",
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "2026 cohort joined the Environmental Safety Engineering Practice Program for the Technology Industry"
+  },
+  "scheme": null,
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "Tujuh Mahasiswa Fakultas Biologi UGM Lolos INTENSE dan Double Degree Program di Da-Yeh University, Taiwan, dengan Jaminan Kerja Dua Tahun di Industri Taiwan",
+    "url": "https://biologi.ugm.ac.id/2026/07/22/tujuh-mahasiswa-fakultas-biologi-ugm-lolos-intense-dan-double-degree-program-di-da-yeh-university-taiwan-dengan-jaminan-kerja-dua-tahun-di-industri-taiwan/",
+    "date": "2026-07-22"
+   },
+   {
+    "title": "Faculty of Biology UGM and Da-Yeh University Explore Fast Track and INTENSE Programs to Strengthen Academic Collaboration",
+    "url": "https://biologi.ugm.ac.id/en/2026/11/01/faculty-of-biology-ugm-and-da-yeh-university-explore-fast-track-and-intense-programs-to-strengthen-academic-collaboration/",
+    "date": "2026-11-01"
+   },
+   {
+    "title": "Undergraduate - DaYeh University",
+    "url": "https://oiabiologyugm.notion.site/33c262662fb8806aa0efcd17f364fc08",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "nigintern",
+  "name": "NIGINTERN Research Internship, National Institute of Genetics",
+  "type": "internship",
+  "host": "National Institute of Genetics (NIG) / SOKENDAI",
+  "country": "Japan",
+  "duration": "About 1.5 months (June–July)",
+  "typical_timing": "Apply around January",
+  "funding": "full",
+  "funding_detail": "Fully funded by NIG",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Undergraduate and master's students worldwide; about nine interns accepted each year; recommendation letters"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2023
+  ],
+  "sources": [
+   {
+    "title": "Selected Biology Student to Become Intern in the 2023 NIGINTERN Japan Program",
+    "url": "https://biologi.ugm.ac.id/en/2023/05/08/selected-biology-student-to-become-intern-in-the-2023-nigintern-japan-program/",
+    "date": "2023-05-08"
+   }
+  ]
+ },
+ {
+  "id": "jasso-japan-exchange",
+  "name": "JASSO Student Exchange Support Program at Yamagata University",
+  "type": "exchange",
+  "host": "Yamagata University",
+  "country": "Japan",
+  "duration": null,
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": "JASSO scholarship (amount not stated)",
+  "eligibility": {
+   "level": [],
+   "min_gpa": null,
+   "language": null,
+   "other": "Nominated as scholarship recipient; supervised by a Yamagata professor"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2024
+  ],
+  "sources": [
+   {
+    "title": "Faculty of Biology Student Selected for Scholarship Nomination for Student Exchange Support Program 2024 at Yamagata University",
+    "url": "https://biologi.ugm.ac.id/en/2024/05/20/faculty-of-biology-student-selected-for-scholarship-nomination-for-student-exchange-support-program-2024-at-yamagata-university/",
+    "date": "2024-05-20"
+   }
+  ]
+ },
+ {
+  "id": "uthm-exchange",
+  "name": "Student Exchange and Credit Transfer with Universiti Tun Hussein Onn Malaysia",
+  "type": "exchange",
+  "host": "Faculty of Applied Sciences and Technology, UTHM",
+  "country": "Malaysia",
+  "duration": "1 semester",
+  "typical_timing": "Odd semester, starting around October",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": 3.0,
+   "language": "TOEFL/IELTS/AcEPT equivalent to 450",
+   "other": "Quota 10; one semester of lectures at UTHM (e.g. Plant Community Ecology, Ethnobiology, Principles of Biodiversity, Aquatic Ecology, Microbial Diversity); reason for joining, CV; fill Pra-KRS in Simaster"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "sources": [
+   {
+    "title": "Universiti Tun Hussein Onn Malaysia",
+    "url": "https://oiabiologyugm.notion.site/33d262662fb88095be78f12584105fe6",
+    "date": null
+   },
+   {
+    "title": "The Faculty Biology UGM Holds Socialization for the 6th Student Exchange to UTHM Malaysia 2023",
+    "url": "https://biologi.ugm.ac.id/en/2023/08/28/the-faculty-biology-ugm-holds-socialization-for-the-6th-student-exchange-to-uthm-malaysia-2023/",
+    "date": "2023-08-28"
+   },
+   {
+    "title": "Faculty of Biology UGM Releases Students to Participate in Student Exchange to UTHM Malaysia",
+    "url": "https://biologi.ugm.ac.id/en/2024/10/15/faculty-of-biology-ugm-releases-students-to-participate-in-student-exchange-to-uthm-malaysia/",
+    "date": "2024-10-15"
+   }
+  ]
+ },
+ {
+  "id": "iireps-kasetsart",
+  "name": "iIREPs SciKU Graduate Student Exchange, Kasetsart University",
+  "type": "research",
+  "host": "Faculty of Science, Kasetsart University",
+  "country": "Thailand",
+  "duration": "3 months",
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": "Short-term scholarship for internship or research (amount not stated)",
+  "eligibility": {
+   "level": [
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Needs a partner professor at Kasetsart"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2024
+  ],
+  "sources": [
+   {
+    "title": "Master’s Student in Biology at Universitas Gadjah Mada Awarded iIREPs SciKU 2024 Scholarship",
+    "url": "https://biologi.ugm.ac.id/en/2024/05/31/masters-student-in-biology-at-universitas-gadjah-mada-awarded-iireps-sciku-2024-scholarship/",
+    "date": "2024-05-31"
+   }
+  ]
+ },
+ {
+  "id": "uc-summer-school-searca",
+  "name": "University Consortium (UC) Summer School, SEARCA",
+  "type": "short-term",
+  "host": "Rotating UC member university (2026: IPB University)",
+  "country": null,
+  "duration": "About 2 weeks",
+  "typical_timing": "September–October (2026)",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "For postgraduate students of UC member universities"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "Biology Master’s Student Participates in the 10th UC Summer School 2026 on Agromaritime Resource Management at IPB University",
+    "url": "https://biologi.ugm.ac.id/en/2026/10/13/biology-masters-student-participates-in-the-10th-uc-summer-school-2026-on-agromaritime-resource-management-at-ipb-university/",
+    "date": "2026-10-13"
+   }
+  ]
+ },
+ {
+  "id": "naist-research-internship",
+  "name": "Doctoral research internship at NAIST",
+  "type": "research",
+  "host": "Nara Institute of Science and Technology (NAIST)",
+  "country": "Japan",
+  "duration": "2 months (Oct–Nov 2024)",
+  "typical_timing": null,
+  "funding": "partial",
+  "funding_detail": "Funded by the Iida Scholarship (2024)",
+  "eligibility": {
+   "level": [
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Arranged through supervisors' links with NAIST labs"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2024
+  ],
+  "sources": [
+   {
+    "title": "The Doctor in Biology Study Program of Biology UGM Partners with NAIST, Japan, for a Research Internship in Metabolomics",
+    "url": "https://biologi.ugm.ac.id/en/2024/12/11/the-doctor-in-biology-study-program-of-biology-ugm-partners-with-naist-japan-for-a-research-internship-in-metabolomics/",
+    "date": "2024-12-11"
+   }
+  ]
+ },
+ {
+  "id": "igem",
+  "name": "iGEM Grand Jamboree (synthetic biology competition)",
+  "type": "conference",
+  "host": "iGEM Foundation",
+  "country": "France",
+  "duration": "Several days (2023: 2–5 November, Paris)",
+  "typical_timing": "Grand Jamboree in late October/November (2023: 2–5 November)",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Joins the multi-faculty UGM-Indonesia team"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2023
+  ],
+  "sources": [
+   {
+    "title": "Four Biology students have achieved three awards at the Grand Jamboree – International Genetically Engineered Machine (iGEM) Competition in Paris.",
+    "url": "https://biologi.ugm.ac.id/en/2023/11/06/four-biology-students-have-achieved-three-awards-at-the-grand-jamboree-international-genetically-engineered-machine-igem-competition-in-paris/",
+    "date": "2023-11-06"
+   }
+  ]
+ },
+ {
+  "id": "one-health-leipzig",
+  "name": "Summer School on One Health in Leipzig",
+  "type": "short-term",
+  "host": "Faculty of Veterinary Medicine, Leipzig University",
+  "country": "Germany",
+  "duration": "2 weeks (2026: 9–21 August)",
+  "typical_timing": "Apply by end of April (2026)",
+  "funding": "self",
+  "funding_detail": "Self-funded; program fee covers accommodation, flights, visa and hospitality",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "TOEFL/IELTS/AcEPT equivalent to 500",
+   "other": "Active Faculty of Biology UGM student; motivation letter; valid passport"
+  },
+  "scheme": "Faculty",
+  "apply_url": "http://ugm.id/OneHealthLeipzig26",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "2026 Summer School on One Health in Leipzig",
+    "url": "https://oiabiologyugm.notion.site/33c262662fb88023a67fcbc12d121600",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "one-health-buc",
+  "name": "Summer School on One Health at Badr University in Cairo",
+  "type": "short-term",
+  "host": "Badr University in Cairo (BUC)",
+  "country": "Egypt",
+  "duration": "1 week (2026: 17–24 October)",
+  "typical_timing": "Apply by 30 April or 31 July (2026)",
+  "funding": "self",
+  "funding_detail": "Self-funded; program fee covers accommodation, flights, visa and hospitality",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "TOEFL/IELTS/AcEPT equivalent to 500",
+   "other": "Active Faculty of Biology UGM student; motivation letter; valid passport"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "2026 Summer School on One Health at BUC",
+    "url": "https://oiabiologyugm.notion.site/33c262662fb8809091e5f0207f808993",
+    "date": null
+   },
+   {
+    "title": "UGM’s Young Voices Resonate in Egypt: Six Biology Students and Three Faculty Members Share One Health Perspectives",
+    "url": "https://biologi.ugm.ac.id/en/2026/10/22/ugms-young-voices-resonate-in-egypt-six-biology-students-and-three-faculty-members-share-one-health-perspectives/",
+    "date": "2026-10-22"
+   }
+  ]
+ },
+ {
+  "id": "ugm-equity-outbound",
+  "name": "UGM EQUITY International Student Exchange (outbound)",
+  "type": "exchange",
+  "host": "Partner universities with an active MoU/MoA with the nominating faculty",
+  "country": null,
+  "duration": "Up to one semester",
+  "typical_timing": "2026/27 call: nominations 30 Nov – 30 Dec 2026; results 4 Feb 2027; exchange Feb–Sep 2027",
+  "funding": null,
+  "funding_detail": "Financial support paid directly to selected students (amounts in the call); 60 outbound places",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "TOEFL ITP 500, TOEFL iBT 60, IELTS 6.0, Duolingo 100, or a language document the partner accepts",
+   "other": "At least 4 semesters done (S1) or 2 semesters (S2/S3); LoA or proof of application from partner; never joined an in-person credit-bearing international mobility; nominated by the Faculty"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/EQUITYStudentApplicationForm",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "Call for Applications: UGM EQUITY International Student Exchange (Inbound and Outbound) Academic Year 2026/2027",
+    "url": "https://oia.ugm.ac.id/2026/11/30/call-for-applications-ugm-equity-international-student-exchange-inbound-and-outbound-2026-2027/",
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ {
+  "id": "nupace-nagoya",
+  "name": "Nagoya University Program for Academic Exchange (NUPACE)",
+  "type": "exchange",
+  "host": "Nagoya University",
+  "country": "Japan",
+  "duration": "4–12 months",
+  "typical_timing": "Two intakes: late September or early April; UGM nomination months earlier",
+  "funding": null,
+  "funding_detail": "Some students are nominated by Nagoya for a JASSO Student Exchange Support Program scholarship",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": 3.0,
+   "language": "English or Japanese (internationally recognised test score)",
+   "other": "Faculty nomination letter, study plan, reference letter, health certificate, bank statement; guided research possible"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": null,
+  "years_seen": [
+   2023,
+   2025,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Japan] Nagoya University Program for Academic Exchange (NUPACE) Spring Semester 2027",
+    "url": "https://oia.ugm.ac.id/2026/03/05/japan-nagoya-university-program-for-academic-exchange-nupace-spring-semester-2027/",
+    "date": "2026-03-05"
+   },
+   {
+    "title": "[Japan] Nagoya University Program for Academic Exchange (NUPACE) AY 2026/27",
+    "url": "https://oia.ugm.ac.id/2026/02/12/japan-nagoya-university-program-for-academic-exchange-nupace-ay-2026-27/",
+    "date": "2026-02-12"
+   },
+   {
+    "title": "[Japan] Nagoya University Program for Academic Exchange (NUPACE) AY 2025/26",
+    "url": "https://oia.ugm.ac.id/2025/02/02/japan-nagoya-university-program-for-academic-exchange-nupace-ay-2025-26/",
+    "date": "2025-02-02"
+   },
+   {
+    "title": "[Japan] Nagoya University Program for Academic Exchange (NUPACE) AY 2023/24",
+    "url": "https://oia.ugm.ac.id/2023/01/20/japan-nagoya-university-program-for-academic-exchange-nupace-ay-2023-24/",
+    "date": "2023-01-20"
+   }
+  ]
+ },
+ {
+  "id": "utsip-kashiwa",
+  "name": "UTSIP Kashiwa Summer Internship Program",
+  "type": "internship",
+  "host": "Graduate School of Frontier Sciences, The University of Tokyo (Kashiwa Campus)",
+  "country": "Japan",
+  "duration": "Summer",
+  "typical_timing": "2027 call: UGM form by 2 Jan 2027, then apply to GSFS by 13 Jan 2027 17:00 JST",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "English proficiency certificate (no minimum stated)",
+   "other": "Undergraduates who will not have finished their bachelor's during the program; interest in graduate study in Japan"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2025,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Japan] UTSIP Kashiwa – Summer Internship Program 2027",
+    "url": "https://oia.ugm.ac.id/2026/12/03/japan-utsip-kashiwa-summer-internship-program-2027/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "[Japan] UTSIP Kashiwa 2026 – Summer Internship Program in Japan",
+    "url": "https://oia.ugm.ac.id/2025/12/12/japan-utsip-kashiwa-2026-summer-internship-program-in-japan/",
+    "date": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "groningen-summer-of-research",
+  "name": "Abel Tasman Summer of Research (ISCOMS + research internship), University of Groningen / UMCG",
+  "type": "research",
+  "host": "Graduate School of Medical Sciences, University of Groningen / UMCG",
+  "country": "Netherlands",
+  "duration": "ISCOMS congress (4 days) and/or research internship of 4 weeks up to 90 days",
+  "typical_timing": "2026 edition: ISCOMS abstract deadline 11 Jan 2026; ISCOMS 1–4 June, internship from 8 June",
+  "funding": "partial",
+  "funding_detail": "GSMS sponsorship: ISCOMS fees covered for selected partner students; internship sponsorship for students aiming at a sandwich PhD or research master's",
+  "eligibility": {
+   "level": [
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Master's students or graduates and early-stage PhD candidates"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Netherlands] University of Groningen – Abel Tasman Summer of Research 2026 (ISCOMS & Research Internship)",
+    "url": "https://oia.ugm.ac.id/2025/12/18/netherlands-university-of-groningen-abel-tasman-summer-of-research-2026-iscoms-research-internship/",
+    "date": "2025-12-18"
+   }
+  ]
+ },
+ {
+  "id": "daad-summer-courses",
+  "name": "DAAD University Summer Course Scholarships",
+  "type": "short-term",
+  "host": "German universities (DAAD-funded summer courses)",
+  "country": "Germany",
+  "duration": "Summer language and culture course",
+  "typical_timing": "2027 call published September 2026",
+  "funding": "full",
+  "funding_detail": "Course fee, accommodation, one-time EUR 475, travel allowance, health/accident/liability insurance",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": "German at least B1; CV and motivation letter in German",
+   "other": "Enrolled bachelor's or master's students of any discipline, aged 18+"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2025,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[German] DAAD University – Summer Courses 2027 (Scholarship Involved)",
+    "url": "https://oia.ugm.ac.id/2026/09/08/german-daad-university-summer-courses-2027/",
+    "date": "2026-09-08"
+   },
+   {
+    "title": "[Call for Applicants] DAAD Hochschulsommerkurs 2026",
+    "url": "https://oia.ugm.ac.id/2025/10/22/call-for-applicants-daad-hochschulsommerkurs-2026/",
+    "date": "2025-10-22"
+   }
+  ]
+ },
+ {
+  "id": "lindau-nobel-meeting",
+  "name": "Lindau Nobel Laureate Meeting (Physiology/Medicine) – Indonesian delegation",
+  "type": "conference",
+  "host": "Lindau Foundation, with Kemdiktisaintek",
+  "country": "Germany",
+  "duration": "About 5 days (2027: 27 June – 2 July)",
+  "typical_timing": "Registration 14–25 Sep 2026, selection Sep–Oct 2026",
+  "funding": "full",
+  "funding_detail": "About EUR 5,000 per person from Lindau Foundation and Kemdiktisaintek: visa, travel, participation fee, accommodation",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.8,
+   "language": "Fluent English",
+   "other": "Indonesian citizen, age ≤35, life sciences, never attended Lindau. S1: GPA ≥3.80, research assistant experience and an international publication. S2: h-index ≥3; S3: h-index ≥5. Two recommendation letters"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Open for Application] 76th Lindau Nobel Laureate Meetings in Physiology and Medicine",
+    "url": "https://oia.ugm.ac.id/2026/09/17/open-for-application-76th-lindau-nobel-laureate-meetings-in-physiology-and-medicine/",
+    "date": "2026-09-17"
+   }
+  ]
+ },
+ {
+  "id": "step-yu-yamagata",
+  "name": "Yamagata University Short-Term Exchange Programs (STEP-YU)",
+  "type": "exchange",
+  "host": "Yamagata University",
+  "country": "Japan",
+  "duration": null,
+  "typical_timing": "2027–28 call: UGM application by 10 Oct 2026",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "Proficient in English (certificate required)",
+   "other": "Faculty nomination letter, academic advisor recommendation, travel insurance"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "Yamagata University – 2027–2028 Short-Term Exchange Programs (STEP-YU)",
+    "url": "https://oia.ugm.ac.id/2026/09/18/yamagata-university-2027-2028-short-term-exchange-programs-step-yu/",
+    "date": "2026-09-18"
+   }
+  ]
+ },
+ {
+  "id": "jardine-scholarship",
+  "name": "UGM–Jardine Foundation Scholarship (Oxford and Cambridge)",
+  "type": "scholarship",
+  "host": "Jardine Foundation; University of Oxford and University of Cambridge",
+  "country": "United Kingdom",
+  "duration": "Postgraduate study up to 4 years",
+  "typical_timing": "2027 admission call published June 2026",
+  "funding": "full",
+  "funding_detail": "Tuition, college fees, annual stipend, UK Immigration Health Surcharge, economy airfare; two scholarships a year for UGM",
+  "eligibility": {
+   "level": [
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": "Satisfactory English",
+   "other": "UGM alumni or staff recommended by UGM; must secure a place at Oxford or Cambridge; Indonesian national or resident"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": null,
+  "years_seen": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[United Kingdom] UGM-Jardine Foundation Scholarship 2027 Admission for Postgraduate Studies at Cambridge University and Oxford University",
+    "url": "https://oia.ugm.ac.id/2026/06/04/united-kingdom-ugm-jardine-foundation-scholarship-2027-admission-for-postgraduate-studies-at-cambridge-university-and-oxford-university/",
+    "date": "2026-06-04"
+   },
+   {
+    "title": "[United Kingdom] UGM-Jardine Foundation Scholarship 2026 Admission",
+    "url": "https://oia.ugm.ac.id/2025/05/16/united-kingdom-ugm-jardine-foundation-scholarship-2026-admission/",
+    "date": "2025-05-16"
+   },
+   {
+    "title": "[United Kingdom] UGM-Jardine Foundation Scholarship 2025 Admission",
+    "url": "https://oia.ugm.ac.id/2024/05/13/united-kingdom-ugm-jardine-foundation-scholarship-2025-admission/",
+    "date": "2024-05-13"
+   },
+   {
+    "title": "[United Kingdom] UGM-Jardine Foundation Scholarship 2024 Admission",
+    "url": "https://oia.ugm.ac.id/2023/05/16/united-kingdom-ugm-jardine-foundation-scholarship-2024-admission/",
+    "date": "2023-05-16"
+   }
+  ]
+ },
+ {
+  "id": "dundee-accelerated-double-degree",
+  "name": "UGM–University of Dundee accelerated pathway (3+1+1) and 1+1 Double Degree Master's",
+  "type": "double-degree",
+  "host": "University of Dundee",
+  "country": "United Kingdom",
+  "duration": "3+1+1 (two bachelor's degrees in 4 years, master's in the 5th) or 1+1 master's",
+  "typical_timing": "Agreement signed October 2026",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Fields: Pharmacy, Pharmacology and Biomedical Science (3+1+1); Biomedical and Molecular Science (1+1 master's)"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "UGM and University of Dundee Open Accelerated Pathway to a Double Degree in Bachelor’s and Master’s Programmes",
+    "url": "https://oia.ugm.ac.id/2026/10/15/ugm-and-university-of-dundee-open-accelerated-pathway-to-a-double-degree-in-bachelors-and-masters-programmes/",
+    "date": "2026-10-15"
+   },
+   {
+    "title": "Master - University of Dundee",
+    "url": "https://oiabiologyugm.notion.site/33d262662fb8806c8f02ef80063b2c83",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "kyoto-aflsp",
+  "name": "Kyoto University Asian Future Leaders Scholarship Program (AFLSP)",
+  "type": "scholarship",
+  "host": "Kyoto University",
+  "country": "Japan",
+  "duration": "Up to 2 years (master's)",
+  "typical_timing": "April 2027 intake; apply directly",
+  "funding": null,
+  "funding_detail": "Monthly scholarship about JPY 150,000–220,000",
+  "eligibility": {
+   "level": [
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": "High proficiency in English",
+   "other": "Expecting to enrol in a master's program at Kyoto; must attend the BXAI Summer Program"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Japan] Kyoto University – Asian Future Leaders Scholarship Program (AFLSP) for April 2027",
+    "url": "https://oia.ugm.ac.id/2026/08/21/japan-kyoto-university-asian-future-leaders-scholarship-program-aflsp-for-april-2027/",
+    "date": "2026-08-21"
+   }
+  ]
+ },
+ {
+  "id": "kumamoto-graduate-short-term-exchange",
+  "name": "Kumamoto University Graduate Short-Term Exchange Program",
+  "type": "exchange",
+  "host": "Kumamoto University",
+  "country": "Japan",
+  "duration": "Up to one year (courses or research)",
+  "typical_timing": "Fall intake (2025 call in April)",
+  "funding": "partial",
+  "funding_detail": "Entrance, admission and tuition fees waived; students pay travel, accommodation and health care",
+  "eligibility": {
+   "level": [
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": null
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2025
+  ],
+  "sources": [
+   {
+    "title": "[Japan] Kumamoto University – JASSO-Funded Graduate Short-Term Exchange Program Fall 2025",
+    "url": "https://oia.ugm.ac.id/2025/04/11/japan-kumamoto-university-jasso-funded-graduate-short-term-exchange-program-fall-2025/",
+    "date": "2025-04-11"
+   }
+  ]
+ },
+ {
+  "id": "uc-chile-global-research",
+  "name": "UC Chile Global Research Program: Global Internships for Research",
+  "type": "research",
+  "host": "Pontificia Universidad Católica de Chile",
+  "country": "Chile",
+  "duration": null,
+  "typical_timing": "2024 edition: deadline 26 November 2023",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Master's and senior undergraduate students; on-site or virtual; 15+ projects including biological sciences"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2023
+  ],
+  "sources": [
+   {
+    "title": "[Chile] UC Chile – Global Research Program: Global Internships for Research and Practice-Based Learning 2024",
+    "url": "https://oia.ugm.ac.id/2023/11/07/chile-uc-chile-global-research-program-global-internships-for-research-and-practice-based-learning-2024/",
+    "date": "2023-11-07"
+   },
+   {
+    "title": "[Chili] Virtual Research Internships at UC Chile",
+    "url": "https://oia.ugm.ac.id/2023/01/06/chili-virtual-research-internships-at-uc-chile/",
+    "date": "2023-01-06"
+   }
+  ]
+ },
+ {
+  "id": "anu-future-research-talent",
+  "name": "ANU Future Research Talent (FRT) Program",
+  "type": "research",
+  "host": "ANU College of Science and Medicine (and other colleges)",
+  "country": "Australia",
+  "duration": null,
+  "typical_timing": "2027 call: UGM internal deadline 10 Sep 2026",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": "English proficiency certificate (no minimum stated)",
+   "other": "Indonesian citizen living in Indonesia; nominated by UGM; research project in a listed field (Biology, Medical Research, Epidemiology…); research proposal of at least 3 pages; not a previous FRT awardee"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Australia] Australian National University – The 2027 ANU Future Research Talent (FRT) Program",
+    "url": "https://oia.ugm.ac.id/2026/08/19/australia-australian-national-university-the-2027-anu-future-research-talent-frt-program/",
+    "date": "2026-08-19"
+   }
+  ]
+ },
+ {
+  "id": "ubc-seed-forestry",
+  "name": "Canada-ASEAN SEED Scholarship exchange at UBC Faculty of Forestry",
+  "type": "exchange",
+  "host": "Faculty of Forestry, University of British Columbia",
+  "country": "Canada",
+  "duration": "Short-term study or research",
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": "Canada-ASEAN SEED scholarship from Global Affairs Canada (levels on the SEED website)",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2"
+   ],
+   "min_gpa": 3.0,
+   "language": "Proficient in English",
+   "other": "Biology students welcome but take most courses in Forestry; meet course prerequisites; faculty nomination"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": null,
+  "years_seen": [
+   2025
+  ],
+  "sources": [
+   {
+    "title": "[Canada] University of British Columbia – ASEAN SEED Scholarship Program 2025",
+    "url": "https://oia.ugm.ac.id/2025/03/03/canada-university-of-british-columbia-asean-seed-scholarship-program-2025/",
+    "date": "2025-03-03"
+   }
+  ]
+ },
+ {
+  "id": "kumamoto-ijep-jasso",
+  "name": "Kumamoto University IJEP Short-Term Exchange with JASSO Scholarship (Environmental Leader Program)",
+  "type": "research",
+  "host": "Graduate School of Science and Technology, Kumamoto University",
+  "country": "Japan",
+  "duration": "6 or 11 months (from October)",
+  "typical_timing": "2023 edition: apply by 19 May 2023",
+  "funding": "partial",
+  "funding_detail": "JASSO scholarship JPY 80,000 per month; students pay flights, housing, food and insurance",
+  "eligibility": {
+   "level": [
+    "S2",
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": "Proficient in English",
+   "other": "Find a prospective Kumamoto supervisor before applying; research project plus environment-related lectures and field trip"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2023
+  ],
+  "sources": [
+   {
+    "title": "[Japan] Kumamoto University – IJEP Short-Term Exchange Program with JASSO Scholarship 2023",
+    "url": "https://oia.ugm.ac.id/2023/03/31/japan-kumamoto-university-ijep-short-term-exchange-program-with-jasso-scholarship-2023/",
+    "date": "2023-03-31"
+   }
+  ]
+ },
+ {
+  "id": "umt-exchange",
+  "name": "Universiti Malaysia Terengganu Exchange and Ocean Summer Program",
+  "type": "exchange",
+  "host": "Universiti Malaysia Terengganu (UMT)",
+  "country": "Malaysia",
+  "duration": "One semester (exchange) or summer program",
+  "typical_timing": "2024/25: semesters start 17 March and 1 October 2024",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [],
+   "min_gpa": null,
+   "language": null,
+   "other": "Exchange disciplines include Biodiversity, Environmental Management & Science and Marine Science; internship and volunteer programs also offered"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": null,
+  "years_seen": [
+   2024
+  ],
+  "sources": [
+   {
+    "title": "[Malaysia] Universiti Malaysia Terengganu – Exchange Program & Summer Program 2024",
+    "url": "https://oia.ugm.ac.id/2024/01/19/malaysia-universiti-malaysia-terengganu-exchange-program-summer-program-2024/",
+    "date": "2024-01-19"
+   }
+  ]
+ },
+ {
+  "id": "aun-acts",
+  "name": "AUN-ACTS credit transfer exchange",
+  "type": "exchange",
+  "host": "ASEAN University Network member universities",
+  "country": null,
+  "duration": null,
+  "typical_timing": "Check host calendars on acts.ui.ac.id",
+  "funding": "partial",
+  "funding_detail": "Partial scholarship: tuition fee waived",
+  "eligibility": {
+   "level": [],
+   "min_gpa": null,
+   "language": "Depends on host university",
+   "other": "Learning agreement approved by academic advisor and Vice Dean; credits transferred to UGM; faculty nomination"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://acts.ui.ac.id",
+  "years_seen": [
+   2022
+  ],
+  "sources": [
+   {
+    "title": "AUN-ACTS (ASEAN University Network-ASEAN Credit Transfer System)",
+    "url": "https://oia.ugm.ac.id/2022/02/21/aun-acts-asean-university-network-asean-credit-transfer-system-2/",
+    "date": "2022-02-21"
+   }
+  ]
+ },
+ {
+  "id": "greifswald-doctoral-double-degree",
+  "name": "Doctoral Double Degree with Universität Greifswald",
+  "type": "double-degree",
+  "host": "University of Greifswald",
+  "country": "Germany",
+  "duration": null,
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": "Students have won host scholarships such as LGFVO M-V (7 doctoral students per semester) and DAAD-STIBET",
+  "eligibility": {
+   "level": [
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": null
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2023,
+   2025
+  ],
+  "sources": [
+   {
+    "title": "Mahasiswi Program Doktor Double Degree Fakultas Biologi di Universität Greifswald, Jerman, peroleh Beasiswa LGFVO M-V",
+    "url": "https://biologi.ugm.ac.id/en/2023/09/12/mahasiswi-program-doktor-double-degree-fakultas-biologi-di-universitat-greifswald-jerman-peroleh-beasiswa-lgfvo-m-v-2/",
+    "date": "2023-09-12"
+   },
+   {
+    "title": "Tiara Putri, UGM Double Degree Doctoral Student of the Faculty of Biology, Awarded Prestigious DAAD-STIBET Scholarship",
+    "url": "https://biologi.ugm.ac.id/en/2025/05/09/tiara-putri-ugm-double-degree-doctoral-student-of-the-faculty-of-biology-awarded-prestigious-daad-stibet-scholarship/",
+    "date": "2025-05-09"
+   },
+   {
+    "title": "UGM Double Degree Doctoral Student from Faculty of Biology Wins Poster Prize at the 77th Annual Conference of the German Society for Hygiene and Microbiology (DGHM) 2025",
+    "url": "https://biologi.ugm.ac.id/en/2025/09/26/ugm-double-degree-doctoral-student-from-faculty-of-biology-wins-poster-prize-at-the-77th-annual-conference-of-the-german-society-for-hygiene-and-microbiology-dghm-2025/",
+    "date": "2025-09-26"
+   }
+  ]
+ },
+ {
+  "id": "equity-joint-supervision-sandwich",
+  "name": "Doctoral research sandwich under the EQUITY Joint Supervision grant",
+  "type": "research",
+  "host": "Partner university of the supervising team (2026: Mie University)",
+  "country": "Japan",
+  "duration": "About 1 month (2026: 8 Oct – 9 Nov)",
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": "Funded through the Academic Internationalization Strengthening Grant (Joint Supervision EQUITY Scheme) led by the UGM supervisor",
+  "eligibility": {
+   "level": [
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Doctoral students whose supervisor holds the grant; international co-supervisor hosts the stay"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": null,
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "UGM Doctoral Student Identifies Mango Anthracnose Pathogen in Indonesia During Research Sandwich in Mie University, Japan",
+    "url": "https://biologi.ugm.ac.id/en/2026/11/16/ugm-doctoral-student-identifies-mango-anthracnose-pathogen-in-indonesia-during-research-sandwich-in-mie-university-japan/",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Faculty of Biology UGM Realizes World-Class Education and Accelerates Research Quality with Mie University through the Joint Supervision EQUITY Program 2026",
+    "url": "https://biologi.ugm.ac.id/en/2026/07/06/faculty-of-biology-ugm-realizes-world-class-education-and-accelerates-research-quality-with-mie-university-through-the-joint-supervision-equity-program-2026/",
+    "date": "2026-07-06"
+   }
+  ]
+ },
+ {
+  "id": "leiden-joint-research",
+  "name": "Joint research stay at Leiden (Naturalis Biodiversity Center / Hortus botanicus)",
+  "type": "research",
+  "host": "Leiden University, Naturalis Biodiversity Center",
+  "country": "Netherlands",
+  "duration": "About 2 weeks (2025: 7–19 October)",
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S3"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Part of the Faculty's long-standing partnership with Leiden University"
+  },
+  "scheme": "Faculty",
+  "apply_url": null,
+  "years_seen": [
+   2025
+  ],
+  "sources": [
+   {
+    "title": "Ph.D. STUDENT FROM BIOLOGY UGM CONDUCTED JOINT RESEARCH AT NATURALIS BIODIVERSITY CENTER & HORTUS BOTANICUS LEIDEN NETHERLAND",
+    "url": "https://biologi.ugm.ac.id/en/2025/10/14/ph-d-student-from-biology-ugm-conducted-joint-research-at-naturalis-biodiversity-center-hortus-botanicus-leiden-netherland/",
+    "date": "2025-10-14"
+   },
+   {
+    "title": "Doctoral - University of Leiden",
+    "url": "https://oiabiologyugm.notion.site/33d262662fb880268d51fddd5fd1d4d9",
+    "date": null
+   }
+  ]
+ },
+ {
+  "id": "lpdp",
+  "name": "LPDP Scholarship for study abroad",
+  "type": "scholarship",
+  "host": "Indonesia Endowment Fund for Education (LPDP)",
+  "country": null,
+  "duration": "Full master's degree abroad",
+  "typical_timing": null,
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S2"
+   ],
+   "min_gpa": null,
+   "language": null,
+   "other": "Biology alumni have used it for master's at NUS and Edinburgh (2024)"
+  },
+  "scheme": "External",
+  "apply_url": null,
+  "years_seen": [
+   2024
+  ],
+  "sources": [
+   {
+    "title": "IUP Biology Alumni, Faculty of Biology UGM, Receive 2024 LPDP Scholarship",
+    "url": "https://biologi.ugm.ac.id/en/2024/06/14/iup-biology-alumni-faculty-of-biology-ugm-receive-2024-lpdp-scholarship/",
+    "date": "2024-06-14"
+   },
+   {
+    "title": "Herpetology Study Group (KSH) Alumni Sharing 2024 – Unlocking Futures: A Journey to LPDP Scholarship",
+    "url": "https://biologi.ugm.ac.id/en/2024/05/13/herpetology-study-group-ksh-alumni-sharing-2024-unlocking-futures-a-journey-to-lpdp-scholarship/",
+    "date": "2024-05-13"
+   },
+   {
+    "title": "LPDP Scholarship",
+    "url": "https://oiabiologyugm.notion.site/33d262662fb880dda7b9ee5d12438c70",
+    "date": null
+   }
+  ]
+ }
+]
