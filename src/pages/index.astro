@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import RouteMap from "../components/RouteMap.astro";
-import { programs, TYPES, FUND, fundKey, stats, countries, datesIn, safeUrl } from "../lib/data.js";
+import { programs, TYPES, FUND, fundKey, stats, countries, datesIn, safeUrl, LAND } from "../lib/data.js";
 
 const base = import.meta.env.BASE_URL;
 const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -61,15 +61,21 @@ const years = (e) => e.years_seen && e.years_seen.join(", ");
 
     <ul id="cards" class="cards">
       {programs.map((e) => {
-        const g = e.eligibility, fk = fundKey(e), apply = safeUrl(e.apply_url);
+        const g = e.eligibility, fk = fundKey(e), apply = safeUrl(e.apply_url), land = LAND[e.country];
         const text = [e.name, e.host, e.country, e.duration, g.other, g.language, TYPES[e.type], e.funding_detail].filter(Boolean).join(" ").toLowerCase();
         return (
           <li class="card" id={e.id} data-type={e.type} data-fund={fk} data-country={e.country || ""} data-levels={g.level.join(" ")} data-noeng={noScoreOk(e) ? "1" : ""} data-text={text}>
-            <div class="card-top">
-              <span class="type">{TYPES[e.type]}</span>
-              <span class={`fund f-${fk}`}>{FUND[fk]}</span>
+            <div class="cover">
+              {safeUrl(land?.img) && <img src={land.img} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />}
+              {land && <span class="credit">{land.place}{land.credit && safeUrl(land.page) && <> · <a href={land.page} target="_blank" rel="noopener">photo: {land.credit}</a></>}</span>}
             </div>
+            <div class="card-body">
+            {land && <img class="flag" src={`${base}flags/${land.iso}.svg`} alt={`Flag of ${e.country}`} width="48" height="36" />}
             <h3>{e.name}</h3>
+            <div class="card-top">
+              <span class="tag">{TYPES[e.type]}</span>
+              <span class={`tag fund f-${fk}`}>{FUND[fk]}</span>
+            </div>
             <p class="where">{[e.host, e.country].filter(Boolean).join(" · ")}</p>
             <dl class="facts">
               <dt>Level</dt><dd>{g.level.length ? g.level.join(", ") : "Not stated"}</dd>
@@ -87,6 +93,7 @@ const years = (e) => e.years_seen && e.years_seen.join(", ");
                 <summary>Sources ({e.sources.length})</summary>
                 <ul>{e.sources.filter((s) => safeUrl(s.url)).map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.title || s.url}</a>{s.date && <span class="small"> · {s.date}</span>}</li>)}</ul>
               </details>
+            </div>
             </div>
           </li>
         );
@@ -173,11 +180,19 @@ const years = (e) => e.years_seen && e.years_seen.join(", ");
   .filters input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--route); }
   .count { font-weight: 700; margin: 8px 0 12px; }
   .cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 16px; }
-  .card { border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px; background: var(--bg); scroll-margin-top: 120px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; background: var(--bg); scroll-margin-top: 120px; box-shadow: 0 1px 2px rgb(15 15 15 / .06); transition: box-shadow .15s, transform .15s; }
+  .card:hover { box-shadow: 0 6px 18px rgb(15 15 15 / .12); transform: translateY(-1px); }
   .card:target { outline: 3px solid var(--route); }
-  .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13px; font-weight: 700; }
-  .type { color: var(--muted); }
-  .fund { padding: 1px 8px; border-radius: 999px; border: 1.5px solid currentColor; }
+  .cover { position: relative; height: 150px; background: linear-gradient(135deg, var(--route), color-mix(in srgb, var(--route) 55%, var(--gold))); }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .credit { position: absolute; right: 0; bottom: 0; max-width: 100%; padding: 2px 8px; font-size: 11px; color: #fff; background: rgb(0 0 0 / .55); border-top-left-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .credit a { color: #fff; }
+  .card-body { padding: 0 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card-body > :first-child:not(.flag) { margin-top: 14px; }
+  .flag { width: 48px; height: 36px; margin-top: -18px; border-radius: 4px; box-shadow: 0 0 0 3px var(--bg), 0 1px 4px rgb(0 0 0 / .25); position: relative; object-fit: cover; }
+  .card-top { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; font-weight: 600; }
+  .tag { padding: 1px 8px; border-radius: 4px; background: var(--panel); color: var(--muted); }
+  .fund { background: color-mix(in srgb, currentColor 12%, var(--bg)); }
   .f-full { color: var(--full); } .f-partial { color: var(--partial); } .f-self { color: var(--self); } .f-none { color: var(--none); }
   .card h3 { font-size: 19px; font-weight: 800; letter-spacing: -.01em; }
   .where { margin: 0; color: var(--muted); font-size: 15px; }

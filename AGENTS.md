@@ -20,6 +20,7 @@ scripts/gather.py        pulls posts from the WordPress REST APIs
 ## Rules
 - **Astro only.** Pages are static Astro output; keep client JS small and dependency-free (the map is drawn at build time). Pin npm versions exactly. Python scripts use the standard library only.
 - A new host country needs an entry in `CITY` in `src/lib/data.js` so the map can draw its route.
+  It also needs an entry in `data/landscapes.json` (`iso`, `place`), its flag copied from `flag-icons` (MIT) to `public/flags/<iso>.svg`, and a run of `python3 scripts/landscapes.py "<Country>"` to fill in the Commons photo URL and credit.
 - **Never invent data.** Every field in `opportunities.json` must come from a linked source. If the source doesn't say, use `null`. Every entry needs at least one `sources[].url`.
 - **Outgoing only.** Skip incoming programs, MoU signings, visits by foreign delegations and research-only news.
 - Follow the schema in `PRD.md §5` exactly. Enum values: `type`, `funding`, `eligibility.level`.
