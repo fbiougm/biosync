@@ -56,4 +56,8 @@ export const stats = {
   level: (l) => programs.filter((e) => e.eligibility.level.includes(l)).length,
 };
 
+// open | closed | unknown on a YYYY-MM-DD day; the page recomputes this in the browser with today's date.
+export const status = (e, day) => (!e.deadline ? "unknown" : e.deadline === "rolling" ? "open" : e.deadline < day || (e.opens && e.opens > day) ? "closed" : "open");
+export const STATUS = { open: "Open", closed: "Closed", unknown: "Status unknown" };
+
 export const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : null);

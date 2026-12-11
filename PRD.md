@@ -58,6 +58,8 @@ A JSON array, one object per opportunity (a program, not a post; several posts m
   "country": "Japan",
   "duration": "1–3 weeks",
   "typical_timing": "Call ~Mar, travel ~Jul",
+  "opens": "2026-11-01",           // latest call's opening date (ISO), or null
+  "deadline": "2027-02-01",        // latest call's first deadline a UGM student must meet, e.g. the UGM internal form (ISO); "rolling" if the source says applications are open all year; or null
   "funding": "full",               // full | partial | self | null
   "funding_detail": "Flights, accommodation, per diem covered by JST",
   "eligibility": {

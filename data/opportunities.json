@@ -7,6 +7,8 @@
   "country": "Saudi Arabia",
   "duration": "2–6 months",
   "typical_timing": "Rolling, all year round; start and end dates chosen by the student",
+  "opens": null,
+  "deadline": "rolling",
   "funding": "full",
   "funding_detail": "Tuition covered, USD 1000 monthly stipend, private bedroom/bathroom, return airfare; no application fee",
   "eligibility": {
@@ -37,6 +39,8 @@
   "country": "Austria",
   "duration": "9 weeks (Open Program); 3 months (Talents for Future)",
   "typical_timing": "2027 call: portal opens 2026-11-17, closes 2027-01-11 23:00 CET. Open Program 1 Jul – 31 Aug 2027 (full attendance required); Talents for Future 1 Jun – 31 Aug 2027",
+  "opens": "2026-11-17",
+  "deadline": "2027-01-11",
   "funding": "full",
   "funding_detail": "Monthly stipend ~€820 net, free student accommodation, Vienna transport card, travel reimbursement, visa costs; medical insurance via employment contract; no application fee",
   "eligibility": {
@@ -77,6 +81,8 @@
   "country": "Japan",
   "duration": "4–6 months",
   "typical_timing": "Two rounds a year. Spring 2027 round closed 2026-10-15 (internship Apr–Sep 2027); Fall 2027 round closes 2027-04-15 (internship Oct 2027 – Mar 2028). Schedule tentative",
+  "opens": null,
+  "deadline": "2027-04-15",
   "funding": "full",
   "funding_detail": "Round-trip air ticket, furnished accommodation, internship allowance 2,400 JPY per working day, shuttle bus pass, visa (CoE) support. Application fee 5,000 JPY, non-refundable",
   "eligibility": {
@@ -112,6 +118,8 @@
   "country": "Singapore",
   "duration": "About 2 months: research attachment 31 May – 30 Jul 2027, then Asia symposium in Kyoto 3–5 Aug 2027",
   "typical_timing": "2027 call: opens 2026-11-01, closes 2027-02-01 18:00 SGT; results from mid-March 2027; arrive Singapore 30 May 2027. Timeline may change",
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
   "funding": "full",
   "funding_detail": "Stipend with housing, travel grant to and from Singapore, travel to the Asia symposium in Japan",
   "eligibility": {
@@ -151,6 +159,8 @@
   "country": "Japan",
   "duration": "8 weeks in the lab (3 Jun – 30 Jul 2027), then Asia symposium at Kyoto University 3–5 Aug 2027",
   "typical_timing": "2027 call: online application 2026-11-01 to 2027-02-01 15:00 JST; about 10 places. Late submissions not accepted",
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
   "funding": "full",
   "funding_detail": "Accommodation near Hongo/Yayoi campus, round-trip airfare, symposium costs, stipend JPY 280,000 (also covers local transport). Own health and travel insurance required",
   "eligibility": {
@@ -187,6 +197,8 @@
   "country": "Japan",
   "duration": "9 weeks (4 Jun – 5 Aug 2027): 8 weeks of full-time lab research plus the Asia symposium",
   "typical_timing": "2027 call: online application 2026-11-01 15:00 JST to 2027-02-01 15:00 JST; results late March 2027; about 10 places",
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
   "funding": "full",
   "funding_detail": "Economy airfare to Osaka, accommodation in Kyoto, scholarship JPY 180,000 (in two parts). Own health insurance and Kyoto University Co-op Liability Insurance required",
   "eligibility": {
@@ -221,6 +233,8 @@
   "country": "China",
   "duration": "8 weeks of lab research (program 4 Jun – 5 Aug 2027)",
   "typical_timing": "2027 application deadline 2027-02-01",
+  "opens": null,
+  "deadline": "2027-02-01",
   "funding": "full",
   "funding_detail": "Stipend, round-trip air travel to Beijing, summer session tuition, on-campus housing and meal allowance",
   "eligibility": {
@@ -255,6 +269,8 @@
   "country": "India",
   "duration": "8 weeks (7 Jun – 1 Aug 2027), then Asia symposium in Kyoto 2–5 Aug 2027",
   "typical_timing": "2027 call: applications 2026-11-01 to 2027-02-01; about 10 places",
+  "opens": "2026-11-01",
+  "deadline": "2027-02-01",
   "funding": "full",
   "funding_detail": "Stipend, on-campus accommodation and travel support",
   "eligibility": {
@@ -294,6 +310,8 @@
   "country": "Japan",
   "duration": "6 consecutive weeks, full time (summer)",
   "typical_timing": "2027 call: applications 2026-11-12 to 2026-12-25 17:00 JST (recommendation form same deadline); results mid-March to early April 2027",
+  "opens": "2026-11-12",
+  "deadline": "2026-12-25",
   "funding": "partial",
   "funding_detail": "Free housing plus a one-time GSS-UTRIP allowance of JPY 140,000 for students from Asian universities, meant to cover airfare and daily expenses; anything beyond that is self-paid. Own health insurance required",
   "eligibility": {
@@ -333,6 +351,8 @@
   "country": "Japan",
   "duration": "About 2 weeks (2027: 15–23 February)",
   "typical_timing": "Selection Oct–Dec, program in February",
+  "opens": null,
+  "deadline": null,
   "funding": "partial",
   "funding_detail": "Some places funded by scholarship, the rest self-funded (2027: 8 scholarship, 8 self-funded out of 65 applicants)",
   "eligibility": {
@@ -409,6 +429,8 @@
   "country": null,
   "duration": null,
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -466,6 +488,8 @@
   "country": "Australia",
   "duration": "2 years at UGM + 2 years at ANU",
   "typical_timing": "Start in the fall semester (first student started 2023/24)",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -515,6 +539,8 @@
   "country": "United Kingdom",
   "duration": "2 years at UGM + 2 years at Leeds (120 credits per year)",
   "typical_timing": "Apply through UCAS: first deadline late January, second late June",
+  "opens": null,
+  "deadline": null,
   "funding": "partial",
   "funding_detail": "Leeds scholarship of £2,500 per year for qualified students",
   "eligibility": {
@@ -557,6 +583,8 @@
   "country": "Taiwan",
   "duration": "3 years at UGM + 1 year at Da-Yeh + 1 year industry internship (3+1+1i)",
   "typical_timing": "Selection interview in June (2026)",
+  "opens": null,
+  "deadline": null,
   "funding": "full",
   "funding_detail": "INTENSE Program fully funded; graduates may get two years of work placement in Taiwanese industry",
   "eligibility": {
@@ -598,6 +626,8 @@
   "country": "Japan",
   "duration": "About 1.5 months (June–July)",
   "typical_timing": "Apply around January",
+  "opens": null,
+  "deadline": null,
   "funding": "full",
   "funding_detail": "Fully funded by NIG",
   "eligibility": {
@@ -630,6 +660,8 @@
   "country": "Japan",
   "duration": null,
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "JASSO scholarship (amount not stated)",
   "eligibility": {
@@ -659,6 +691,8 @@
   "country": "Malaysia",
   "duration": "1 semester",
   "typical_timing": "Odd semester, starting around October",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -701,6 +735,8 @@
   "country": "Thailand",
   "duration": "3 months",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Short-term scholarship for internship or research (amount not stated)",
   "eligibility": {
@@ -732,6 +768,8 @@
   "country": null,
   "duration": "About 2 weeks",
   "typical_timing": "September–October (2026)",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -764,6 +802,8 @@
   "country": "Japan",
   "duration": "2 months (Oct–Nov 2024)",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": "partial",
   "funding_detail": "Funded by the Iida Scholarship (2024)",
   "eligibility": {
@@ -795,6 +835,8 @@
   "country": "France",
   "duration": "Several days (2023: 2–5 November, Paris)",
   "typical_timing": "Grand Jamboree in late October/November (2023: 2–5 November)",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -826,6 +868,8 @@
   "country": "Germany",
   "duration": "2 weeks (2026: 9–21 August)",
   "typical_timing": "Apply by end of April (2026)",
+  "opens": null,
+  "deadline": "2026-04-30",
   "funding": "self",
   "funding_detail": "Self-funded; program fee covers accommodation, flights, visa and hospitality",
   "eligibility": {
@@ -859,6 +903,8 @@
   "country": "Egypt",
   "duration": "1 week (2026: 17–24 October)",
   "typical_timing": "Apply by 30 April or 31 July (2026)",
+  "opens": null,
+  "deadline": "2026-07-31",
   "funding": "self",
   "funding_detail": "Self-funded; program fee covers accommodation, flights, visa and hospitality",
   "eligibility": {
@@ -897,6 +943,8 @@
   "country": null,
   "duration": "Up to one semester",
   "typical_timing": "2026/27 call: nominations 30 Nov – 30 Dec 2026; results 4 Feb 2027; exchange Feb–Sep 2027",
+  "opens": "2026-11-30",
+  "deadline": "2026-12-30",
   "funding": null,
   "funding_detail": "Financial support paid directly to selected students (amounts in the call); 60 outbound places",
   "eligibility": {
@@ -930,6 +978,8 @@
   "country": "Japan",
   "duration": "4–12 months",
   "typical_timing": "Two intakes: late September or early April; UGM nomination months earlier",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Some students are nominated by Nagoya for a JASSO Student Exchange Support Program scholarship",
   "eligibility": {
@@ -979,6 +1029,8 @@
   "country": "Japan",
   "duration": "Summer",
   "typical_timing": "2027 call: UGM form by 2 Jan 2027, then apply to GSFS by 13 Jan 2027 17:00 JST",
+  "opens": null,
+  "deadline": "2027-01-02",
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1016,6 +1068,8 @@
   "country": "Netherlands",
   "duration": "ISCOMS congress (4 days) and/or research internship of 4 weeks up to 90 days",
   "typical_timing": "2026 edition: ISCOMS abstract deadline 11 Jan 2026; ISCOMS 1–4 June, internship from 8 June",
+  "opens": null,
+  "deadline": "2026-01-11",
   "funding": "partial",
   "funding_detail": "GSMS sponsorship: ISCOMS fees covered for selected partner students; internship sponsorship for students aiming at a sandwich PhD or research master's",
   "eligibility": {
@@ -1048,6 +1102,8 @@
   "country": "Germany",
   "duration": "Summer language and culture course",
   "typical_timing": "2027 call published September 2026",
+  "opens": null,
+  "deadline": null,
   "funding": "full",
   "funding_detail": "Course fee, accommodation, one-time EUR 475, travel allowance, health/accident/liability insurance",
   "eligibility": {
@@ -1086,6 +1142,8 @@
   "country": "Germany",
   "duration": "About 5 days (2027: 27 June – 2 July)",
   "typical_timing": "Registration 14–25 Sep 2026, selection Sep–Oct 2026",
+  "opens": "2026-09-14",
+  "deadline": "2026-09-25",
   "funding": "full",
   "funding_detail": "About EUR 5,000 per person from Lindau Foundation and Kemdiktisaintek: visa, travel, participation fee, accommodation",
   "eligibility": {
@@ -1119,6 +1177,8 @@
   "country": "Japan",
   "duration": null,
   "typical_timing": "2027–28 call: UGM application by 10 Oct 2026",
+  "opens": null,
+  "deadline": "2026-10-10",
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1152,6 +1212,8 @@
   "country": "United Kingdom",
   "duration": "Postgraduate study up to 4 years",
   "typical_timing": "2027 admission call published June 2026",
+  "opens": null,
+  "deadline": null,
   "funding": "full",
   "funding_detail": "Tuition, college fees, annual stipend, UK Immigration Health Surcharge, economy airfare; two scholarships a year for UGM",
   "eligibility": {
@@ -1202,6 +1264,8 @@
   "country": "United Kingdom",
   "duration": "3+1+1 (two bachelor's degrees in 4 years, master's in the 5th) or 1+1 master's",
   "typical_timing": "Agreement signed October 2026",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1239,6 +1303,8 @@
   "country": "Japan",
   "duration": "Up to 2 years (master's)",
   "typical_timing": "April 2027 intake; apply directly",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Monthly scholarship about JPY 150,000–220,000",
   "eligibility": {
@@ -1270,6 +1336,8 @@
   "country": "Japan",
   "duration": "Up to one year (courses or research)",
   "typical_timing": "Fall intake (2025 call in April)",
+  "opens": null,
+  "deadline": null,
   "funding": "partial",
   "funding_detail": "Entrance, admission and tuition fees waived; students pay travel, accommodation and health care",
   "eligibility": {
@@ -1302,6 +1370,8 @@
   "country": "Chile",
   "duration": null,
   "typical_timing": "2024 edition: deadline 26 November 2023",
+  "opens": null,
+  "deadline": "2023-11-26",
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1339,6 +1409,8 @@
   "country": "Australia",
   "duration": null,
   "typical_timing": "2027 call: UGM internal deadline 10 Sep 2026",
+  "opens": null,
+  "deadline": "2026-09-10",
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1372,6 +1444,8 @@
   "country": "Canada",
   "duration": "Short-term study or research",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Canada-ASEAN SEED scholarship from Global Affairs Canada (levels on the SEED website)",
   "eligibility": {
@@ -1404,6 +1478,8 @@
   "country": "Japan",
   "duration": "6 or 11 months (from October)",
   "typical_timing": "2023 edition: apply by 19 May 2023",
+  "opens": null,
+  "deadline": "2023-05-19",
   "funding": "partial",
   "funding_detail": "JASSO scholarship JPY 80,000 per month; students pay flights, housing, food and insurance",
   "eligibility": {
@@ -1436,6 +1512,8 @@
   "country": "Malaysia",
   "duration": "One semester (exchange) or summer program",
   "typical_timing": "2024/25: semesters start 17 March and 1 October 2024",
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1465,6 +1543,8 @@
   "country": null,
   "duration": null,
   "typical_timing": "Check host calendars on acts.ui.ac.id",
+  "opens": null,
+  "deadline": null,
   "funding": "partial",
   "funding_detail": "Partial scholarship: tuition fee waived",
   "eligibility": {
@@ -1494,6 +1574,8 @@
   "country": "Germany",
   "duration": null,
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Students have won host scholarships such as LGFVO M-V (7 doctoral students per semester) and DAAD-STIBET",
   "eligibility": {
@@ -1536,6 +1618,8 @@
   "country": "Japan",
   "duration": "About 1 month (2026: 8 Oct – 9 Nov)",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": "Funded through the Academic Internationalization Strengthening Grant (Joint Supervision EQUITY Scheme) led by the UGM supervisor",
   "eligibility": {
@@ -1572,6 +1656,8 @@
   "country": "Netherlands",
   "duration": "About 2 weeks (2025: 7–19 October)",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1608,6 +1694,8 @@
   "country": null,
   "duration": "Full master's degree abroad",
   "typical_timing": null,
+  "opens": null,
+  "deadline": null,
   "funding": null,
   "funding_detail": null,
   "eligibility": {
@@ -1649,6 +1737,8 @@
   "country": "Japan",
   "duration": "1 week",
   "typical_timing": "2027 call: UGM form by 18 Dec 2026; program 1–6 Mar 2027",
+  "opens": null,
+  "deadline": "2026-12-18",
   "funding": "partial",
   "funding_detail": "KUIS scholarship of JPY 80,000 for 10 students, covering accommodation and local transport (incl. airport bus KIX–Kobe); airfare, travel insurance, lunch and dinner not covered. 2025 call mentioned a JASSO scholarship",
   "eligibility": {
@@ -1694,6 +1784,8 @@
   "country": "Japan",
   "duration": null,
   "typical_timing": "October 2027 intake: UGM form by 20 Jan 2027. Spring 2027 intake: UGM form by 2 Sep 2026",
+  "opens": null,
+  "deadline": "2027-01-20",
   "funding": null,
   "funding_detail": null,
   "eligibility": {

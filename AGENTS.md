@@ -25,6 +25,7 @@ scripts/gather.py        pulls posts from the WordPress REST APIs
 - **Outgoing only.** Skip incoming programs, MoU signings, visits by foreign delegations and research-only news.
 - Follow the schema in `PRD.md §5` exactly. Enum values: `type`, `funding`, `eligibility.level`.
 - Past calls are history, not open calls. The UI must not imply that a deadline is current.
+  Open / closed / unknown is worked out in the browser from `opens` and `deadline` against today's date; with no `deadline` it is unknown, and `"rolling"` (all-year applications, as stated by the source) is always open.
 - Keep the page usable on a phone and readable on a projector (large type, high contrast).
 - Accessibility: keyboard navigation for slides, labelled form controls, sufficient contrast.
 
