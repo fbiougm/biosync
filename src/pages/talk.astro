@@ -15,6 +15,27 @@ const gpaStated = gpas.reduce((s, [, n]) => s + n, 0);
 const levels = ["S1", "S2", "S3"].map((l) => ({ l, n: stats.level(l) }));
 const max = (rows) => Math.max(...rows.map((r) => r.n));
 const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+// Photos are hotlinked from the faculty staff pages (biologi.ugm.ac.id/tenaga-pendidik/ and /tenaga-kependidikan/).
+const STAFF_IMG = "https://biologi.ugm.ac.id/wp-content/uploads/sites/11/";
+const staff = [
+  ["Vice Dean III", "Dr. Tri Rini Nuringtyas, M.Sc.", "2025/11/Dr.-Tri-Rini-Nuringtyas-S.Si_.-M.Sc_"],
+  ["Head, OIA Biology", "Matin Nuhamunada, S.Si., M.Sc., Ph.D.", "2025/11/Matin-Nuhamunada-S.Si_.-M.Sc_.-Ph.D"],
+  ["Vice Head, OIA Biology", "Dr. Nur Indah Septriani, S.Si., M.Sc.", "2025/11/Nur-Indah-Septriani-S.Si_.-M.Sc_.-Ph.D"],
+  ["Staff, OIA Biology", "Anysah Nur Fauziyah, S.Si.", "2026/04/Anysah-Nur-Fauziyah-S.Si_"],
+];
+const academic = [
+  ["Vice Dean I", "Sukirno, S.Si., M.Sc., Ph.D.", "2025/11/Sukirno-S.Si_.-M.Sc_.-Ph.D"],
+  ["Student Affairs", "Dr. Fajar Sofyantoro", "2025/11/Dr.-Fajar-Sofyantoro-S.Si_.-M.Sc_"],
+  ["Manager, International Undergraduate Program (IUP)", "Dr. Luthfi Nurhidayat, S.Si., M.Sc.", "2025/11/Dr.-Luthfi-Nurhidayat-S.Si_.-M.Sc_"],
+  ["Staff, IUP", "Aulia Ayu Rizki, S.Pd.", "2026/04/Aulia-Ayu-Rizki-S.Pd_"],
+];
+const teams = [
+  { slide: "Who we are", title: "We're OIA Biology, and we're here to get you abroad", job: "Under the Vice Dean III: partner universities, calls, nominations and documents", people: staff,
+    note: "Ask us about calls, nominations and documents: oia.biology@ugm.ac.id" },
+  { slide: "Academic team", title: "The academic team makes your time abroad count", job: "Under the Vice Dean I: credit transfer, academic guidance and the International Undergraduate Program (IUP)", people: academic,
+    note: "Talk to them before you apply about which courses can count toward your degree." },
+];
+const portrait = ([role, name, img], top) => ({ role, name, top, src: `${STAFF_IMG}${img}-343x480.jpg` });
 const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, e }))).sort((a, b) => a.d.localeCompare(b.d));
 ---
 <Base title="Growing Beyond: BIOSYNC 2026 talk">
@@ -28,6 +49,22 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
       </div>
       <div class="qr-box"><img src={`${base}qr.svg`} alt="QR code for fbiougm.github.io/biosync" /><span>fbiougm.github.io/biosync</span></div>
     </section>
+
+    {teams.map((t) => (
+      <section class="slide" aria-label={t.slide}>
+        <h2>{t.title}</h2>
+        <p class="note">{t.job}</p>
+        <div class="people">
+          {t.people.map((p, i) => portrait(p, i === 0)).map((p) => (
+            <figure class={p.top ? "person top" : "person"}>
+              <img src={p.src} alt={`Photo of ${p.name}`} width="343" height="480" referrerpolicy="no-referrer" />
+              <figcaption><span>{p.role}</span><b>{p.name}</b></figcaption>
+            </figure>
+          ))}
+        </div>
+        <p class="note">{t.note}</p>
+      </section>
+    ))}
 
     <section class="slide" aria-label="Why go">
       <h2>One semester, one lab, one summer abroad can change your path</h2>
@@ -70,6 +107,33 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
       </div>
     </section>
 
+    <section class="slide" aria-label="UGM exchange rules">
+      <h2>UGM's rules for exchange under a partner agreement</h2>
+      <p class="note">Host tuition is waived; you keep paying UGM tuition. The host's own requirements apply on top.</p>
+      <ul class="rules">
+        <li><b>Semester 3–6</b>, an active student (not on leave), at least <b>60 credits</b></li>
+        <li><b>GPA 3.00</b> or the host's minimum</li>
+        <li><b>TOEFL 550, iBT 80 or IELTS 6.5</b>, or the host's required score</li>
+        <li><b>Recommendation</b> from your academic supervisor and <b>nomination</b> from the Dean or Vice Dean</li>
+        <li><b>One exchange application at a time</b>: wait for the result before applying to another</li>
+        <li><b>Quotas</b> differ by partner and semester</li>
+      </ul>
+      <p class="note">Source: oia.ugm.ac.id/opportunity-outgoing-2026</p>
+    </section>
+
+    <section class="slide" aria-label="From call to credit transfer">
+      <h2>From call to credit transfer, and who helps at each step</h2>
+      <ol class="route">
+        <li><i class="who-oia">OIA Biology</i><b>Find a call</b> on oia.ugm.ac.id, in the explorer, or ask us</li>
+        <li><i class="who-acad">Academic Affairs</i><b>Plan your credits</b>: check which host courses can count toward your degree before you apply</li>
+        <li><i class="who-oia">OIA Biology</i><b>Get your nomination letter</b>: signed by the Dean or Vice Dean, processed by OIA Biology. Add enrolment letter, CV, motivation letter, transcript, passport and English certificate</li>
+        <li><i class="who-ugm">OIA UGM</i><b>Submit at ugm.id/IntExposureApplication</b>, usually 2–3 weeks before the host's deadline. OIA UGM nominates you; the host decides</li>
+        <li><i class="who-ugm">Student Affairs</i><b>Got your LoA?</b> Start the PDLN overseas travel permit at the Directorate of Student Affairs right away</li>
+        <li><i class="who-acad">Academic Affairs</i><b>Back home: transfer your credits</b>, and send your reports to OIA and for the PDLN</li>
+      </ol>
+      <p class="note">Need to withdraw? Write a letter with your reason to the faculty that nominated you, cc OIA UGM.</p>
+    </section>
+
     <section class="slide" aria-label="Calendar">
       <h2>Dates in the latest calls</h2>
       <ol class="dates">
@@ -94,7 +158,7 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
       <ol class="steps">
         <li><b>Get an English score</b> and keep your GPA at 3.00 or above</li>
         <li><b>Pick two or three programs</b> in the explorer and note when they opened last year</li>
-        <li><b>Talk to OIA Biology</b> and ask a lecturer for a recommendation early</li>
+        <li><b>Talk to us early</b>: OIA Biology for partners, calls and nominations; Academic Affairs (Vice Dean I) for credit transfer and academic guidance</li>
       </ol>
       <p class="note">Watch oia.ugm.ac.id, biologi.ugm.ac.id and OIA Biology on Notion · Ask oia.biology@ugm.ac.id or pc.mobility@ugm.ac.id</p>
     </section>
@@ -184,6 +248,22 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
   .dates { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.2vh; font-size: clamp(18px, 2vw, 30px); }
   .dates li { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 24px; border-top: 1px solid var(--line); padding-top: 1vh; }
     .dates time { font-weight: 800; color: var(--route); font-variant-numeric: tabular-nums; }
+  .rules { margin: 0; padding-left: 1.2em; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6vh 4vw; font-size: clamp(18px, 2vw, 30px); max-width: 1400px; }
+  .rules b { color: var(--route); }
+  .route { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4vh 2.4vw; max-width: 1400px; }
+  .route li { counter-increment: step; border-top: 4px solid var(--route); padding-top: 1vh; font-size: clamp(16px, 1.6vw, 24px); }
+  .route li::before { content: counter(step); display: block; font-size: clamp(28px, 3vw, 46px); font-weight: 800; color: var(--gold-ink); line-height: 1; margin-bottom: .6vh; }
+  .route b { display: block; font-size: 1.12em; }
+  .route i { float: right; font-style: normal; font-weight: 700; font-size: .78em; padding: 1px 8px; border-radius: 4px; color: #fff; background: var(--route); }
+  .route i.who-acad { background: var(--full); }
+  .route i.who-ugm { background: var(--muted); }
+  .people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2vw; max-width: 1400px; }
+  .person { margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.6vh; }
+  .person img { width: min(26vh, 100%); aspect-ratio: 1; height: auto; border-radius: 50%; object-fit: cover; object-position: 50% 15%; display: block; background: var(--land); border: 6px solid var(--route); }
+  .person.top img { border-color: var(--gold); }
+  .person figcaption { display: flex; flex-direction: column; }
+  .person span { font-size: clamp(14px, 1.4vw, 20px); font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .person b { font-size: clamp(18px, 1.9vw, 28px); }
   .split { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5vw; align-items: center; }
   .big { font-size: clamp(20px, 2.3vw, 34px); max-width: 26ch; }
   :fullscreen .deckbar { opacity: 0; transition: opacity .2s; }
@@ -193,6 +273,8 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
   @media (max-width: 760px) {
     .title-slide.active { grid-template-columns: minmax(0, 1fr); }
     .title-slide .qr-box { grid-row: 3; grid-column: 1; }
+    .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rules, .route { grid-template-columns: minmax(0, 1fr); }
     .figs, .rows, .split { grid-template-columns: minmax(0, 1fr); }
     .bar { grid-template-columns: 8em minmax(0, 1fr) 3ch; }
   }
