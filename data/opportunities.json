@@ -1640,5 +1640,86 @@
     "date": null
    }
   ]
+ },
+ {
+  "id": "kuis-acp-field-study",
+  "name": "ACP International Field Study Program (Asian Cooperative Program)",
+  "type": "short-term",
+  "host": "Kansai University of International Studies (KUISs)",
+  "country": "Japan",
+  "duration": "1 week",
+  "typical_timing": "2027 call: UGM form by 18 Dec 2026; program 1–6 Mar 2027",
+  "funding": "partial",
+  "funding_detail": "KUIS scholarship of JPY 80,000 for 10 students, covering accommodation and local transport (incl. airport bus KIX–Kobe); airfare, travel insurance, lunch and dinner not covered. 2025 call mentioned a JASSO scholarship",
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "English proficiency (no minimum stated)",
+   "other": "Focus on disaster mitigation and safety. Faculty nomination letter, academic advisor's recommendation, CV, motivation letter, KUIS scholarship form"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2022,
+   2024,
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Japan] [Call For Participants] The 26th ACP International Field Study Program at KUISs",
+    "url": "https://oia.ugm.ac.id/2026/12/10/japan-call-for-participants-the-26th-acp-international-field-study-program-at-kuiss/",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "[Japan] Kansai University of International Studies – 22nd ACP International Field Study Program 2025",
+    "url": "https://oia.ugm.ac.id/2024/11/01/japan-kansai-university-of-international-studies-22nd-acp-international-field-study-program-2025/",
+    "date": "2024-11-01"
+   },
+   {
+    "title": "[Japan] Kansai University of International Studies – ACP International Field Study Program",
+    "url": "https://oia.ugm.ac.id/2022/11/09/japan-kansai-university-of-international-studies-acp-international-field-study-program/",
+    "date": "2022-11-09"
+   }
+  ]
+ },
+ {
+  "id": "chiba-j-pac",
+  "name": "Chiba University Japan Program (J-PAC) Exchange",
+  "type": "exchange",
+  "host": "Chiba University",
+  "country": "Japan",
+  "duration": null,
+  "typical_timing": "October 2027 intake: UGM form by 20 Jan 2027. Spring 2027 intake: UGM form by 2 Sep 2026",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1"
+   ],
+   "min_gpa": null,
+   "language": "English at CEFR B2 (TOEFL iBT 72, IELTS 5.5, Cambridge 160 or Duolingo 110) plus 50 hours of Japanese study, or Japanese at JLPT N2",
+   "other": "From the October 2027 intake: second-year undergraduates or above, must return home after the exchange (the Spring 2027 call also listed S2/S3). Faculty nomination letter, academic advisor's recommendation, CV, motivation letter"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[Japan] Chiba University – J-PAC Program (October 2027 Intake) [Requirement Update!]",
+    "url": "https://oia.ugm.ac.id/2026/12/10/japan-chiba-university-j-pac-program-october-2027-intake-requirement-update/",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "[Japan] Chiba University – J-PAC Exchange Program (Spring 2027)",
+    "url": "https://oia.ugm.ac.id/2026/08/21/japan-chiba-university-j-pac-exchange-program-spring-2027/",
+    "date": "2026-08-21"
+   }
+  ]
  }
 ]
