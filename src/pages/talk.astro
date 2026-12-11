@@ -104,6 +104,7 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
     <span id="counter" aria-live="polite"></span>
     <button type="button" id="prev" class="btn" aria-label="Previous slide">←</button>
     <button type="button" id="next" class="btn" aria-label="Next slide">→</button>
+    <button type="button" id="fs" class="btn" aria-pressed="false" title="Full screen (F)">⛶ Full screen</button>
     <a class="btn" href={base}>Explorer</a>
   </nav>
 </Base>
@@ -125,12 +126,19 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
   dates.filter((li) => !li.hidden).slice(8).forEach((li) => (li.hidden = true));
   document.getElementById("prev").addEventListener("click", () => show(cur - 1));
   document.getElementById("next").addEventListener("click", () => show(cur + 1));
+  const fs = document.getElementById("fs");
+  const toggleFs = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {});
+  fs.addEventListener("click", toggleFs);
+  fs.hidden = !document.fullscreenEnabled; // e.g. iPhone Safari
+  document.addEventListener("fullscreenchange", () => fs.setAttribute("aria-pressed", String(!!document.fullscreenElement)));
   addEventListener("keydown", (ev) => {
     if (ev.target.closest("button, a") && (ev.key === " " || ev.key === "Enter")) return;
     if (["ArrowRight", "PageDown", " "].includes(ev.key)) { ev.preventDefault(); show(cur + 1); }
     else if (["ArrowLeft", "PageUp"].includes(ev.key)) { ev.preventDefault(); show(cur - 1); }
     else if (ev.key === "Home") show(0);
     else if (ev.key === "End") show(slides.length - 1);
+    else if (ev.key === "f" || ev.key === "F") toggleFs();
+    else if (document.fullscreenElement && ev.key === "Escape") return; // browser leaves full screen first
     else if (ev.key === "e" || ev.key === "E" || ev.key === "Escape") location.href = document.querySelector(".deckbar a").href;
   });
   const m = location.hash.match(/^#s(\d+)$/);
@@ -178,6 +186,8 @@ const soon = programs.flatMap((e) => datesIn(e.typical_timing).map((d) => ({ d, 
     .dates time { font-weight: 800; color: var(--route); font-variant-numeric: tabular-nums; }
   .split { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5vw; align-items: center; }
   .big { font-size: clamp(20px, 2.3vw, 34px); max-width: 26ch; }
+  :fullscreen .deckbar { opacity: 0; transition: opacity .2s; }
+  :fullscreen .deckbar:hover, :fullscreen .deckbar:focus-within { opacity: 1; }
   .deckbar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; align-items: center; justify-content: flex-end; padding: 10px 16px; background: color-mix(in srgb, var(--bg) 92%, transparent); border-top: 1px solid var(--line); }
   #counter { margin-right: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
   @media (max-width: 760px) {

@@ -1,4 +1,5 @@
 import raw from "../../data/opportunities.json";
+import land from "../../data/landscapes.json";
 
 export const TYPES = {
   "short-term": "Short-term / summer",
@@ -22,6 +23,9 @@ export const CITY = {
   Chile: ["Santiago", -70.67, -33.45], Canada: ["Vancouver", -123.12, 49.28],
 };
 export const UGM = [110.38, -7.77];
+
+// Flag code and cover photo per country (data/landscapes.json, Commons photo URLs from scripts/landscapes.py).
+export const LAND = land;
 
 const latest = (e) => e.sources.map((s) => s.date || "").sort().pop() || "";
 export const programs = [...raw].sort((a, b) => latest(b).localeCompare(latest(a)));
