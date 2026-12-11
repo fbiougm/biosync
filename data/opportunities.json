@@ -1813,5 +1813,40 @@
     "date": "2026-08-21"
    }
   ]
+ },
+ {
+  "id": "jbnu-exchange",
+  "name": "Jeonbuk National University (JBNU) Student Exchange Program",
+  "type": "exchange",
+  "host": "Jeonbuk National University (JBNU)",
+  "country": "South Korea",
+  "duration": "One semester",
+  "typical_timing": "Spring 2027 semester: UGM form by 15 Nov 2026",
+  "opens": null,
+  "deadline": "2026-11-15",
+  "funding": null,
+  "funding_detail": null,
+  "eligibility": {
+   "level": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "min_gpa": 3.0,
+   "language": "English proficiency (no minimum stated)",
+   "other": "TB test (chest X-ray) or second-dose measles vaccination certificate (positive antibody test also accepted). Application form, self-introduction, study plan, faculty nomination letter"
+  },
+  "scheme": "OIA UGM",
+  "apply_url": "http://ugm.id/IntExposureApplication",
+  "years_seen": [
+   2026
+  ],
+  "sources": [
+   {
+    "title": "[South Korea] Jeonbuk National University (JBNU) – Exchange Program Spring Semester 2027",
+    "url": "https://oia.ugm.ac.id/2026/10/22/south-korea-jeonbuk-national-university-jbnu-exchange-program-spring-semester-2027/",
+    "date": "2026-10-22"
+   }
+  ]
  }
 ]

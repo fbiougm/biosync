@@ -21,6 +21,7 @@ export const CITY = {
   Malaysia: ["Kuala Lumpur", 101.69, 3.14], Thailand: ["Bangkok", 100.5, 13.75], France: ["Paris", 2.35, 48.86],
   Germany: ["Berlin", 13.4, 52.52], Egypt: ["Cairo", 31.24, 30.04], Netherlands: ["Amsterdam", 4.9, 52.37],
   Chile: ["Santiago", -70.67, -33.45], Canada: ["Vancouver", -123.12, 49.28],
+  "South Korea": ["Jeonju", 127.15, 35.82],
 };
 export const UGM = [110.38, -7.77];
 
